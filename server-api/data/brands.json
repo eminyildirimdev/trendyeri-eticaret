@@ -1,0 +1,282 @@
+[
+  {
+    "id": "1",
+    "slug": "amazon",
+    "name": "Amazon"
+  },
+  {
+    "id": "2",
+    "slug": "annibale-colombo",
+    "name": "Annibale Colombo"
+  },
+  {
+    "id": "3",
+    "slug": "apple",
+    "name": "Apple"
+  },
+  {
+    "id": "4",
+    "slug": "asus",
+    "name": "Asus"
+  },
+  {
+    "id": "5",
+    "slug": "attitude",
+    "name": "Attitude"
+  },
+  {
+    "id": "6",
+    "slug": "bath-trends",
+    "name": "Bath Trends"
+  },
+  {
+    "id": "7",
+    "slug": "beats",
+    "name": "Beats"
+  },
+  {
+    "id": "8",
+    "slug": "calvin-klein",
+    "name": "Calvin Klein"
+  },
+  {
+    "id": "9",
+    "slug": "casual-comfort",
+    "name": "Casual Comfort"
+  },
+  {
+    "id": "10",
+    "slug": "chanel",
+    "name": "Chanel"
+  },
+  {
+    "id": "11",
+    "slug": "chic-cosmetics",
+    "name": "Chic Cosmetics"
+  },
+  {
+    "id": "12",
+    "slug": "classic-wear",
+    "name": "Classic Wear"
+  },
+  {
+    "id": "13",
+    "slug": "comfort-trends",
+    "name": "Comfort Trends"
+  },
+  {
+    "id": "14",
+    "slug": "dell",
+    "name": "Dell"
+  },
+  {
+    "id": "15",
+    "slug": "dior",
+    "name": "Dior"
+  },
+  {
+    "id": "16",
+    "slug": "dolce-gabbana",
+    "name": "Dolce & Gabbana"
+  },
+  {
+    "id": "17",
+    "slug": "elegance-collection",
+    "name": "Elegance Collection"
+  },
+  {
+    "id": "18",
+    "slug": "essence",
+    "name": "Essence"
+  },
+  {
+    "id": "19",
+    "slug": "fashion-diva",
+    "name": "Fashion Diva"
+  },
+  {
+    "id": "20",
+    "slug": "fashion-express",
+    "name": "Fashion Express"
+  },
+  {
+    "id": "21",
+    "slug": "furniture-co",
+    "name": "Furniture Co."
+  },
+  {
+    "id": "22",
+    "slug": "gadgetmaster",
+    "name": "GadgetMaster"
+  },
+  {
+    "id": "23",
+    "slug": "gigabyte",
+    "name": "Gigabyte"
+  },
+  {
+    "id": "24",
+    "slug": "glamour-beauty",
+    "name": "Glamour Beauty"
+  },
+  {
+    "id": "25",
+    "slug": "gucci",
+    "name": "Gucci"
+  },
+  {
+    "id": "26",
+    "slug": "heshe",
+    "name": "Heshe"
+  },
+  {
+    "id": "27",
+    "slug": "huawei",
+    "name": "Huawei"
+  },
+  {
+    "id": "28",
+    "slug": "iwc",
+    "name": "IWC"
+  },
+  {
+    "id": "29",
+    "slug": "knoll",
+    "name": "Knoll"
+  },
+  {
+    "id": "30",
+    "slug": "kuzey-erkek",
+    "name": "Kuzey Erkek"
+  },
+  {
+    "id": "31",
+    "slug": "lavin-studio",
+    "name": "Lavin Studio"
+  },
+  {
+    "id": "32",
+    "slug": "lenovo",
+    "name": "Lenovo"
+  },
+  {
+    "id": "33",
+    "slug": "longines",
+    "name": "Longines"
+  },
+  {
+    "id": "34",
+    "slug": "modaline",
+    "name": "Modaline"
+  },
+  {
+    "id": "35",
+    "slug": "mutfakca",
+    "name": "Mutfakça"
+  },
+  {
+    "id": "36",
+    "slug": "nail-couture",
+    "name": "Nail Couture"
+  },
+  {
+    "id": "37",
+    "slug": "nike",
+    "name": "Nike"
+  },
+  {
+    "id": "38",
+    "slug": "off-white",
+    "name": "Off White"
+  },
+  {
+    "id": "39",
+    "slug": "olay",
+    "name": "Olay"
+  },
+  {
+    "id": "40",
+    "slug": "oppo",
+    "name": "Oppo"
+  },
+  {
+    "id": "41",
+    "slug": "pampi",
+    "name": "Pampi"
+  },
+  {
+    "id": "42",
+    "slug": "prada",
+    "name": "Prada"
+  },
+  {
+    "id": "43",
+    "slug": "provision",
+    "name": "ProVision"
+  },
+  {
+    "id": "44",
+    "slug": "puma",
+    "name": "Puma"
+  },
+  {
+    "id": "45",
+    "slug": "realme",
+    "name": "Realme"
+  },
+  {
+    "id": "46",
+    "slug": "rolex",
+    "name": "Rolex"
+  },
+  {
+    "id": "47",
+    "slug": "samsung",
+    "name": "Samsung"
+  },
+  {
+    "id": "48",
+    "slug": "snaptech",
+    "name": "SnapTech"
+  },
+  {
+    "id": "49",
+    "slug": "sporium",
+    "name": "Sporium"
+  },
+  {
+    "id": "50",
+    "slug": "techgear",
+    "name": "TechGear"
+  },
+  {
+    "id": "51",
+    "slug": "urban-chic",
+    "name": "Urban Chic"
+  },
+  {
+    "id": "52",
+    "slug": "vaseline",
+    "name": "Vaseline"
+  },
+  {
+    "id": "53",
+    "slug": "velvet-touch",
+    "name": "Velvet Touch"
+  },
+  {
+    "id": "54",
+    "slug": "vivo",
+    "name": "Vivo"
+  },
+  {
+    "id": "55",
+    "slug": "yuvam",
+    "name": "Yuvam"
+  },
+  {
+    "id": "56",
+    "slug": "zamansiz",
+    "name": "Zamansız"
+  }
+]

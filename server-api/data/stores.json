@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "slug": "moda-deposu",
+    "name": "Moda Deposu",
+    "rating": 9.2,
+    "city": "İstanbul"
+  },
+  {
+    "id": "2",
+    "slug": "teknoloji-pazari",
+    "name": "Teknoloji Pazarı",
+    "rating": 9.6,
+    "city": "Ankara"
+  },
+  {
+    "id": "3",
+    "slug": "ev-dunyasi",
+    "name": "Ev Dünyası",
+    "rating": 8.9,
+    "city": "İzmir"
+  },
+  {
+    "id": "4",
+    "slug": "guzellik-kosesi",
+    "name": "Güzellik Köşesi",
+    "rating": 9.4,
+    "city": "Bursa"
+  },
+  {
+    "id": "5",
+    "slug": "spor-noktasi",
+    "name": "Spor Noktası",
+    "rating": 9,
+    "city": "Antalya"
+  },
+  {
+    "id": "6",
+    "slug": "saatci-usta",
+    "name": "Saatçi Usta",
+    "rating": 9.7,
+    "city": "Konya"
+  }
+]

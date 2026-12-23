@@ -1,0 +1,4975 @@
+[
+  {
+    "id": "1",
+    "name": "Uzatıcı Etkili Maskara",
+    "brandSlug": "essence",
+    "brandName": "Essence",
+    "categorySlug": "kozmetik",
+    "categoryName": "Kozmetik",
+    "storeSlug": "guzellik-kosesi",
+    "storeName": "Güzellik Köşesi",
+    "price": 319.99,
+    "oldPrice": null,
+    "rating": 3.5,
+    "reviewCount": 2132,
+    "freeShipping": true,
+    "stock": 7,
+    "images": [
+      "/img/products/1-1.webp"
+    ],
+    "description": "Essence Uzatıcı Etkili Maskara, Kozmetik kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-06-16T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "2",
+    "name": "Aynalı Far Paleti",
+    "brandSlug": "glamour-beauty",
+    "brandName": "Glamour Beauty",
+    "categorySlug": "kozmetik",
+    "categoryName": "Kozmetik",
+    "storeSlug": "guzellik-kosesi",
+    "storeName": "Güzellik Köşesi",
+    "price": 639.99,
+    "oldPrice": null,
+    "rating": 4.8,
+    "reviewCount": 264,
+    "freeShipping": true,
+    "stock": 22,
+    "images": [
+      "/img/products/2-1.webp"
+    ],
+    "description": "Glamour Beauty Aynalı Far Paleti, Kozmetik kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "3",
+    "name": "Toz Pudra",
+    "brandSlug": "velvet-touch",
+    "brandName": "Velvet Touch",
+    "categorySlug": "kozmetik",
+    "categoryName": "Kozmetik",
+    "storeSlug": "guzellik-kosesi",
+    "storeName": "Güzellik Köşesi",
+    "price": 479.99,
+    "oldPrice": null,
+    "rating": 3.6,
+    "reviewCount": 1176,
+    "freeShipping": true,
+    "stock": 21,
+    "images": [
+      "/img/products/3-1.webp"
+    ],
+    "description": "Velvet Touch Toz Pudra, Kozmetik kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-01-03T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "4",
+    "name": "Kırmızı Ruj",
+    "brandSlug": "chic-cosmetics",
+    "brandName": "Chic Cosmetics",
+    "categorySlug": "kozmetik",
+    "categoryName": "Kozmetik",
+    "storeSlug": "guzellik-kosesi",
+    "storeName": "Güzellik Köşesi",
+    "price": 415.99,
+    "oldPrice": 493.99,
+    "rating": 4.2,
+    "reviewCount": 1088,
+    "freeShipping": true,
+    "stock": 3,
+    "images": [
+      "/img/products/4-1.webp"
+    ],
+    "description": "Chic Cosmetics Kırmızı Ruj, Kozmetik kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-01-12T00:00:00.000Z",
+    "campaignSlugs": [
+      "guzellik-haftasi"
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Kırmızı Oje",
+    "brandSlug": "nail-couture",
+    "brandName": "Nail Couture",
+    "categorySlug": "kozmetik",
+    "categoryName": "Kozmetik",
+    "storeSlug": "guzellik-kosesi",
+    "storeName": "Güzellik Köşesi",
+    "price": 287.99,
+    "oldPrice": null,
+    "rating": 4.1,
+    "reviewCount": 23,
+    "freeShipping": false,
+    "stock": 4,
+    "images": [
+      "/img/products/5-1.webp"
+    ],
+    "description": "Nail Couture Kırmızı Oje, Kozmetik kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-09-03T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "6",
+    "name": "CK One Unisex Parfüm",
+    "brandSlug": "calvin-klein",
+    "brandName": "Calvin Klein",
+    "categorySlug": "kozmetik",
+    "categoryName": "Kozmetik",
+    "storeSlug": "guzellik-kosesi",
+    "storeName": "Güzellik Köşesi",
+    "price": 1599.99,
+    "oldPrice": 2092.99,
+    "rating": 3.4,
+    "reviewCount": 86,
+    "freeShipping": true,
+    "stock": 31,
+    "images": [
+      "/img/products/6-1.webp",
+      "/img/products/6-2.webp",
+      "/img/products/6-3.webp"
+    ],
+    "description": "Calvin Klein CK One Unisex Parfüm, Kozmetik kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-10-11T00:00:00.000Z",
+    "campaignSlugs": [
+      "guzellik-haftasi"
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Coco Noir Kadın Parfüm",
+    "brandSlug": "chanel",
+    "brandName": "Chanel",
+    "categorySlug": "kozmetik",
+    "categoryName": "Kozmetik",
+    "storeSlug": "guzellik-kosesi",
+    "storeName": "Güzellik Köşesi",
+    "price": 4159.99,
+    "oldPrice": 4794.99,
+    "rating": 3.5,
+    "reviewCount": 1734,
+    "freeShipping": true,
+    "stock": 36,
+    "images": [
+      "/img/products/7-1.webp",
+      "/img/products/7-2.webp",
+      "/img/products/7-3.webp"
+    ],
+    "description": "Chanel Coco Noir Kadın Parfüm, Kozmetik kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-11-04T00:00:00.000Z",
+    "campaignSlugs": [
+      "guzellik-haftasi"
+    ]
+  },
+  {
+    "id": "8",
+    "name": "J'adore Kadın Parfüm",
+    "brandSlug": "dior",
+    "brandName": "Dior",
+    "categorySlug": "kozmetik",
+    "categoryName": "Kozmetik",
+    "storeSlug": "guzellik-kosesi",
+    "storeName": "Güzellik Köşesi",
+    "price": 2879.99,
+    "oldPrice": null,
+    "rating": 4.6,
+    "reviewCount": 2007,
+    "freeShipping": true,
+    "stock": 39,
+    "images": [
+      "/img/products/8-1.webp",
+      "/img/products/8-2.webp",
+      "/img/products/8-3.webp"
+    ],
+    "description": "Dior J'adore Kadın Parfüm, Kozmetik kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-07-08T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "9",
+    "name": "Dolce Shine Kadın Parfüm",
+    "brandSlug": "dolce-gabbana",
+    "brandName": "Dolce & Gabbana",
+    "categorySlug": "kozmetik",
+    "categoryName": "Kozmetik",
+    "storeSlug": "guzellik-kosesi",
+    "storeName": "Güzellik Köşesi",
+    "price": 2239.99,
+    "oldPrice": null,
+    "rating": 4.7,
+    "reviewCount": 2172,
+    "freeShipping": true,
+    "stock": 25,
+    "images": [
+      "/img/products/9-1.webp",
+      "/img/products/9-2.webp",
+      "/img/products/9-3.webp"
+    ],
+    "description": "Dolce & Gabbana Dolce Shine Kadın Parfüm, Kozmetik kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-08-12T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "10",
+    "name": "Bloom Kadın Parfüm",
+    "brandSlug": "gucci",
+    "brandName": "Gucci",
+    "categorySlug": "kozmetik",
+    "categoryName": "Kozmetik",
+    "storeSlug": "guzellik-kosesi",
+    "storeName": "Güzellik Köşesi",
+    "price": 2559.99,
+    "oldPrice": 3691.99,
+    "rating": 4.8,
+    "reviewCount": 1334,
+    "freeShipping": true,
+    "stock": 29,
+    "images": [
+      "/img/products/10-1.webp",
+      "/img/products/10-2.webp",
+      "/img/products/10-3.webp"
+    ],
+    "description": "Gucci Bloom Kadın Parfüm, Kozmetik kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-08-21T00:00:00.000Z",
+    "campaignSlugs": [
+      "guzellik-haftasi"
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Çift Kişilik Karyola",
+    "brandSlug": "annibale-colombo",
+    "brandName": "Annibale Colombo",
+    "categorySlug": "ev-yasam",
+    "categoryName": "Ev & Yaşam",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 60799.99,
+    "oldPrice": 89141.99,
+    "rating": 4.3,
+    "reviewCount": 1580,
+    "freeShipping": true,
+    "stock": 30,
+    "images": [
+      "/img/products/11-1.webp",
+      "/img/products/11-2.webp",
+      "/img/products/11-3.webp"
+    ],
+    "description": "Annibale Colombo Çift Kişilik Karyola, Ev & Yaşam kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-11-18T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "12",
+    "name": "Üçlü Koltuk",
+    "brandSlug": "annibale-colombo",
+    "brandName": "Annibale Colombo",
+    "categorySlug": "ev-yasam",
+    "categoryName": "Ev & Yaşam",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 79999.99,
+    "oldPrice": 107510.99,
+    "rating": 4.5,
+    "reviewCount": 1646,
+    "freeShipping": true,
+    "stock": 40,
+    "images": [
+      "/img/products/12-1.webp",
+      "/img/products/12-2.webp",
+      "/img/products/12-3.webp"
+    ],
+    "description": "Annibale Colombo Üçlü Koltuk, Ev & Yaşam kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-07-19T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "13",
+    "name": "Kiraz Ağacı Komodin",
+    "brandSlug": "furniture-co",
+    "brandName": "Furniture Co.",
+    "categorySlug": "ev-yasam",
+    "categoryName": "Ev & Yaşam",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 9599.99,
+    "oldPrice": 13245.99,
+    "rating": 4.5,
+    "reviewCount": 2275,
+    "freeShipping": true,
+    "stock": 26,
+    "images": [
+      "/img/products/13-1.webp",
+      "/img/products/13-2.webp",
+      "/img/products/13-3.webp"
+    ],
+    "description": "Furniture Co. Kiraz Ağacı Komodin, Ev & Yaşam kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-03-29T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "14",
+    "name": "Toplantı Sandalyesi",
+    "brandSlug": "knoll",
+    "brandName": "Knoll",
+    "categorySlug": "ev-yasam",
+    "categoryName": "Ev & Yaşam",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 15999.99,
+    "oldPrice": 22230.99,
+    "rating": 4.9,
+    "reviewCount": 1410,
+    "freeShipping": true,
+    "stock": 13,
+    "images": [
+      "/img/products/14-1.webp",
+      "/img/products/14-2.webp",
+      "/img/products/14-3.webp"
+    ],
+    "description": "Knoll Toplantı Sandalyesi, Ev & Yaşam kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-01-19T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "15",
+    "name": "Aynalı Ahşap Lavabo Dolabı",
+    "brandSlug": "bath-trends",
+    "brandName": "Bath Trends",
+    "categorySlug": "ev-yasam",
+    "categoryName": "Ev & Yaşam",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 25599.99,
+    "oldPrice": 37915.99,
+    "rating": 4.3,
+    "reviewCount": 625,
+    "freeShipping": true,
+    "stock": 5,
+    "images": [
+      "/img/products/15-1.webp",
+      "/img/products/15-2.webp",
+      "/img/products/15-3.webp"
+    ],
+    "description": "Bath Trends Aynalı Ahşap Lavabo Dolabı, Ev & Yaşam kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-08-16T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "43",
+    "name": "Dekoratif Salıncak",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "ev-yasam",
+    "categoryName": "Ev & Yaşam",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 1919.99,
+    "oldPrice": null,
+    "rating": 4.3,
+    "reviewCount": 501,
+    "freeShipping": true,
+    "stock": 21,
+    "images": [
+      "/img/products/43-1.webp",
+      "/img/products/43-2.webp",
+      "/img/products/43-3.webp"
+    ],
+    "description": "Yuvam Dekoratif Salıncak, Ev & Yaşam kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-01-21T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "44",
+    "name": "Soy Ağacı Fotoğraf Çerçevesi",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "ev-yasam",
+    "categoryName": "Ev & Yaşam",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 959.99,
+    "oldPrice": 1286.99,
+    "rating": 3.7,
+    "reviewCount": 1106,
+    "freeShipping": true,
+    "stock": 5,
+    "images": [
+      "/img/products/44-1.webp"
+    ],
+    "description": "Yuvam Soy Ağacı Fotoğraf Çerçevesi, Ev & Yaşam kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-06-26T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "45",
+    "name": "Dekoratif Yapay Bitki",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "ev-yasam",
+    "categoryName": "Ev & Yaşam",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 1279.99,
+    "oldPrice": 1564.99,
+    "rating": 4.1,
+    "reviewCount": 148,
+    "freeShipping": true,
+    "stock": 23,
+    "images": [
+      "/img/products/45-1.webp",
+      "/img/products/45-2.webp",
+      "/img/products/45-3.webp"
+    ],
+    "description": "Yuvam Dekoratif Yapay Bitki, Ev & Yaşam kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-02-20T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "46",
+    "name": "Seramik Saksı",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "ev-yasam",
+    "categoryName": "Ev & Yaşam",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 479.99,
+    "oldPrice": null,
+    "rating": 3.5,
+    "reviewCount": 1248,
+    "freeShipping": true,
+    "stock": 8,
+    "images": [
+      "/img/products/46-1.webp",
+      "/img/products/46-2.webp",
+      "/img/products/46-3.webp"
+    ],
+    "description": "Yuvam Seramik Saksı, Ev & Yaşam kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-01-29T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "47",
+    "name": "Masa Lambası",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "ev-yasam",
+    "categoryName": "Ev & Yaşam",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 1599.99,
+    "oldPrice": 1872.99,
+    "rating": 4.2,
+    "reviewCount": 364,
+    "freeShipping": true,
+    "stock": 6,
+    "images": [
+      "/img/products/47-1.webp"
+    ],
+    "description": "Yuvam Masa Lambası, Ev & Yaşam kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-07-02T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "48",
+    "name": "Bambu Spatula",
+    "brandSlug": "mutfakca",
+    "brandName": "Mutfakça",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 255.99,
+    "oldPrice": null,
+    "rating": 3.6,
+    "reviewCount": 209,
+    "freeShipping": false,
+    "stock": 24,
+    "images": [
+      "/img/products/48-1.webp"
+    ],
+    "description": "Mutfakça Bambu Spatula, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-06-10T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "49",
+    "name": "Siyah Alüminyum Bardak",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 191.99,
+    "oldPrice": 230.99,
+    "rating": 3.5,
+    "reviewCount": 1292,
+    "freeShipping": false,
+    "stock": 21,
+    "images": [
+      "/img/products/49-1.webp",
+      "/img/products/49-2.webp"
+    ],
+    "description": "Yuvam Siyah Alüminyum Bardak, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-07-18T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "50",
+    "name": "Siyah Çırpıcı",
+    "brandSlug": "mutfakca",
+    "brandName": "Mutfakça",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 319.99,
+    "oldPrice": null,
+    "rating": 4.3,
+    "reviewCount": 1139,
+    "freeShipping": true,
+    "stock": 26,
+    "images": [
+      "/img/products/50-1.webp"
+    ],
+    "description": "Mutfakça Siyah Çırpıcı, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-06-07T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "51",
+    "name": "Kutulu Blender",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 1279.99,
+    "oldPrice": null,
+    "rating": 4.2,
+    "reviewCount": 1405,
+    "freeShipping": true,
+    "stock": 21,
+    "images": [
+      "/img/products/51-1.webp",
+      "/img/products/51-2.webp",
+      "/img/products/51-3.webp"
+    ],
+    "description": "Yuvam Kutulu Blender, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-09-24T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "52",
+    "name": "Karbon Çelik Wok Tava",
+    "brandSlug": "mutfakca",
+    "brandName": "Mutfakça",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 959.99,
+    "oldPrice": 1262.99,
+    "rating": 4.3,
+    "reviewCount": 1119,
+    "freeShipping": true,
+    "stock": 34,
+    "images": [
+      "/img/products/52-1.webp"
+    ],
+    "description": "Mutfakça Karbon Çelik Wok Tava, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-03-09T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "53",
+    "name": "Kesme Tahtası",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 415.99,
+    "oldPrice": 562.99,
+    "rating": 4.1,
+    "reviewCount": 1887,
+    "freeShipping": true,
+    "stock": 10,
+    "images": [
+      "/img/products/53-1.webp"
+    ],
+    "description": "Yuvam Kesme Tahtası, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-05-10T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "54",
+    "name": "Narenciye Sıkacağı",
+    "brandSlug": "mutfakca",
+    "brandName": "Mutfakça",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 287.99,
+    "oldPrice": 377.99,
+    "rating": 4.7,
+    "reviewCount": 484,
+    "freeShipping": false,
+    "stock": 18,
+    "images": [
+      "/img/products/54-1.webp"
+    ],
+    "description": "Mutfakça Narenciye Sıkacağı, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-10-07T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "55",
+    "name": "Yumurta Dilimleyici",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 223.99,
+    "oldPrice": 318.99,
+    "rating": 3.7,
+    "reviewCount": 917,
+    "freeShipping": false,
+    "stock": 35,
+    "images": [
+      "/img/products/55-1.webp"
+    ],
+    "description": "Yuvam Yumurta Dilimleyici, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-07-24T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "56",
+    "name": "Elektrikli Ocak",
+    "brandSlug": "mutfakca",
+    "brandName": "Mutfakça",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 1599.99,
+    "oldPrice": 1951.99,
+    "rating": 4,
+    "reviewCount": 1979,
+    "freeShipping": true,
+    "stock": 27,
+    "images": [
+      "/img/products/56-1.webp",
+      "/img/products/56-2.webp",
+      "/img/products/56-3.webp"
+    ],
+    "description": "Mutfakça Elektrikli Ocak, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-03-02T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "57",
+    "name": "İnce Telli Süzgeç",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 319.99,
+    "oldPrice": null,
+    "rating": 4.7,
+    "reviewCount": 1450,
+    "freeShipping": true,
+    "stock": 10,
+    "images": [
+      "/img/products/57-1.webp"
+    ],
+    "description": "Yuvam İnce Telli Süzgeç, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-04-28T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "58",
+    "name": "Yemek Çatalı",
+    "brandSlug": "mutfakca",
+    "brandName": "Mutfakça",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 127.99,
+    "oldPrice": null,
+    "rating": 4.4,
+    "reviewCount": 431,
+    "freeShipping": false,
+    "stock": 16,
+    "images": [
+      "/img/products/58-1.webp"
+    ],
+    "description": "Mutfakça Yemek Çatalı, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-05-10T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "59",
+    "name": "Su Bardağı",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 159.99,
+    "oldPrice": 217.99,
+    "rating": 3.7,
+    "reviewCount": 836,
+    "freeShipping": false,
+    "stock": 18,
+    "images": [
+      "/img/products/59-1.webp"
+    ],
+    "description": "Yuvam Su Bardağı, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-03-27T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "60",
+    "name": "Siyah Rende",
+    "brandSlug": "mutfakca",
+    "brandName": "Mutfakça",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 351.99,
+    "oldPrice": 426.99,
+    "rating": 4,
+    "reviewCount": 916,
+    "freeShipping": true,
+    "stock": 13,
+    "images": [
+      "/img/products/60-1.webp"
+    ],
+    "description": "Mutfakça Siyah Rende, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-08-13T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "61",
+    "name": "El Blenderi",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 1119.99,
+    "oldPrice": null,
+    "rating": 4,
+    "reviewCount": 605,
+    "freeShipping": true,
+    "stock": 29,
+    "images": [
+      "/img/products/61-1.webp"
+    ],
+    "description": "Yuvam El Blenderi, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-01-13T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "62",
+    "name": "Buz Kalıbı",
+    "brandSlug": "mutfakca",
+    "brandName": "Mutfakça",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 191.99,
+    "oldPrice": null,
+    "rating": 3.8,
+    "reviewCount": 1589,
+    "freeShipping": false,
+    "stock": 4,
+    "images": [
+      "/img/products/62-1.webp"
+    ],
+    "description": "Mutfakça Buz Kalıbı, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-10-03T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "63",
+    "name": "Mutfak Eleği",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 255.99,
+    "oldPrice": null,
+    "rating": 4.5,
+    "reviewCount": 90,
+    "freeShipping": false,
+    "stock": 35,
+    "images": [
+      "/img/products/63-1.webp"
+    ],
+    "description": "Yuvam Mutfak Eleği, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-03-26T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "64",
+    "name": "Şef Bıçağı",
+    "brandSlug": "mutfakca",
+    "brandName": "Mutfakça",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 479.99,
+    "oldPrice": null,
+    "rating": 3.5,
+    "reviewCount": 1950,
+    "freeShipping": true,
+    "stock": 12,
+    "images": [
+      "/img/products/64-1.webp"
+    ],
+    "description": "Mutfakça Şef Bıçağı, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-03-13T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "65",
+    "name": "Beslenme Kabı",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 415.99,
+    "oldPrice": 483.99,
+    "rating": 4.7,
+    "reviewCount": 601,
+    "freeShipping": true,
+    "stock": 11,
+    "images": [
+      "/img/products/65-1.webp"
+    ],
+    "description": "Yuvam Beslenme Kabı, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-09-09T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "66",
+    "name": "Mikrodalga Fırın",
+    "brandSlug": "mutfakca",
+    "brandName": "Mutfakça",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 2879.99,
+    "oldPrice": null,
+    "rating": 3.8,
+    "reviewCount": 510,
+    "freeShipping": true,
+    "stock": 32,
+    "images": [
+      "/img/products/66-1.webp",
+      "/img/products/66-2.webp",
+      "/img/products/66-3.webp"
+    ],
+    "description": "Mutfakça Mikrodalga Fırın, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-07-13T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "67",
+    "name": "Kupa Askılığı",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 511.99,
+    "oldPrice": 632.99,
+    "rating": 3.7,
+    "reviewCount": 1777,
+    "freeShipping": true,
+    "stock": 25,
+    "images": [
+      "/img/products/67-1.webp",
+      "/img/products/67-2.webp"
+    ],
+    "description": "Yuvam Kupa Askılığı, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-04-27T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "68",
+    "name": "Yapışmaz Tava",
+    "brandSlug": "mutfakca",
+    "brandName": "Mutfakça",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 799.99,
+    "oldPrice": null,
+    "rating": 4.6,
+    "reviewCount": 1368,
+    "freeShipping": true,
+    "stock": 16,
+    "images": [
+      "/img/products/68-1.webp"
+    ],
+    "description": "Mutfakça Yapışmaz Tava, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-09-07T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "69",
+    "name": "Porselen Tabak",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 127.99,
+    "oldPrice": null,
+    "rating": 4.3,
+    "reviewCount": 826,
+    "freeShipping": false,
+    "stock": 32,
+    "images": [
+      "/img/products/69-1.webp"
+    ],
+    "description": "Yuvam Porselen Tabak, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-09-23T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "70",
+    "name": "Kırmızı Maşa",
+    "brandSlug": "mutfakca",
+    "brandName": "Mutfakça",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 223.99,
+    "oldPrice": 301.99,
+    "rating": 3.9,
+    "reviewCount": 1763,
+    "freeShipping": false,
+    "stock": 34,
+    "images": [
+      "/img/products/70-1.webp"
+    ],
+    "description": "Mutfakça Kırmızı Maşa, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-03-13T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "71",
+    "name": "Cam Kapaklı Çelik Tencere",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 1279.99,
+    "oldPrice": 1624.99,
+    "rating": 4.6,
+    "reviewCount": 1880,
+    "freeShipping": true,
+    "stock": 11,
+    "images": [
+      "/img/products/71-1.webp"
+    ],
+    "description": "Yuvam Cam Kapaklı Çelik Tencere, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-01-06T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "72",
+    "name": "Delikli Spatula",
+    "brandSlug": "mutfakca",
+    "brandName": "Mutfakça",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 287.99,
+    "oldPrice": null,
+    "rating": 4.7,
+    "reviewCount": 512,
+    "freeShipping": false,
+    "stock": 3,
+    "images": [
+      "/img/products/72-1.webp"
+    ],
+    "description": "Mutfakça Delikli Spatula, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-03-03T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "73",
+    "name": "Baharatlık Seti",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 639.99,
+    "oldPrice": 910.99,
+    "rating": 3.7,
+    "reviewCount": 46,
+    "freeShipping": true,
+    "stock": 10,
+    "images": [
+      "/img/products/73-1.webp"
+    ],
+    "description": "Yuvam Baharatlık Seti, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-08-19T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "74",
+    "name": "Yemek Kaşığı",
+    "brandSlug": "mutfakca",
+    "brandName": "Mutfakça",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 159.99,
+    "oldPrice": 195.99,
+    "rating": 3.4,
+    "reviewCount": 436,
+    "freeShipping": false,
+    "stock": 30,
+    "images": [
+      "/img/products/74-1.webp"
+    ],
+    "description": "Mutfakça Yemek Kaşığı, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-09-25T00:00:00.000Z",
+    "campaignSlugs": [
+      "evini-yenile"
+    ]
+  },
+  {
+    "id": "75",
+    "name": "Servis Tepsisi",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 543.99,
+    "oldPrice": null,
+    "rating": 3.7,
+    "reviewCount": 1631,
+    "freeShipping": true,
+    "stock": 34,
+    "images": [
+      "/img/products/75-1.webp"
+    ],
+    "description": "Yuvam Servis Tepsisi, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-06-13T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "76",
+    "name": "Ahşap Merdane",
+    "brandSlug": "mutfakca",
+    "brandName": "Mutfakça",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 383.99,
+    "oldPrice": null,
+    "rating": 4.5,
+    "reviewCount": 1891,
+    "freeShipping": true,
+    "stock": 22,
+    "images": [
+      "/img/products/76-1.webp"
+    ],
+    "description": "Mutfakça Ahşap Merdane, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-03-10T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "77",
+    "name": "Sarı Soyacak",
+    "brandSlug": "yuvam",
+    "brandName": "Yuvam",
+    "categorySlug": "mutfak",
+    "categoryName": "Mutfak",
+    "storeSlug": "ev-dunyasi",
+    "storeName": "Ev Dünyası",
+    "price": 191.99,
+    "oldPrice": null,
+    "rating": 4.7,
+    "reviewCount": 1157,
+    "freeShipping": false,
+    "stock": 11,
+    "images": [
+      "/img/products/77-1.webp"
+    ],
+    "description": "Yuvam Sarı Soyacak, Mutfak kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-08-05T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "78",
+    "name": "MacBook Pro 14 inç Uzay Grisi",
+    "brandSlug": "apple",
+    "brandName": "Apple",
+    "categorySlug": "bilgisayar-tablet",
+    "categoryName": "Bilgisayar & Tablet",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 63999.99,
+    "oldPrice": 91209.99,
+    "rating": 4.2,
+    "reviewCount": 486,
+    "freeShipping": true,
+    "stock": 28,
+    "images": [
+      "/img/products/78-1.webp",
+      "/img/products/78-2.webp",
+      "/img/products/78-3.webp"
+    ],
+    "description": "Apple MacBook Pro 14 inç Uzay Grisi, Bilgisayar & Tablet kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-06-25T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "79",
+    "name": "Zenbook Pro Çift Ekranlı Laptop",
+    "brandSlug": "asus",
+    "brandName": "Asus",
+    "categorySlug": "bilgisayar-tablet",
+    "categoryName": "Bilgisayar & Tablet",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 57599.99,
+    "oldPrice": 75920.99,
+    "rating": 3.7,
+    "reviewCount": 1533,
+    "freeShipping": true,
+    "stock": 23,
+    "images": [
+      "/img/products/79-1.webp",
+      "/img/products/79-2.webp",
+      "/img/products/79-3.webp"
+    ],
+    "description": "Asus Zenbook Pro Çift Ekranlı Laptop, Bilgisayar & Tablet kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-01-25T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "80",
+    "name": "Matebook X Pro Laptop",
+    "brandSlug": "huawei",
+    "brandName": "Huawei",
+    "categorySlug": "bilgisayar-tablet",
+    "categoryName": "Bilgisayar & Tablet",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 44799.99,
+    "oldPrice": 54666.99,
+    "rating": 4.4,
+    "reviewCount": 1246,
+    "freeShipping": true,
+    "stock": 5,
+    "images": [
+      "/img/products/80-1.webp",
+      "/img/products/80-2.webp",
+      "/img/products/80-3.webp"
+    ],
+    "description": "Huawei Matebook X Pro Laptop, Bilgisayar & Tablet kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-03-08T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "81",
+    "name": "Yoga 920 Laptop",
+    "brandSlug": "lenovo",
+    "brandName": "Lenovo",
+    "categorySlug": "bilgisayar-tablet",
+    "categoryName": "Bilgisayar & Tablet",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 35199.99,
+    "oldPrice": null,
+    "rating": 4.2,
+    "reviewCount": 181,
+    "freeShipping": true,
+    "stock": 10,
+    "images": [
+      "/img/products/81-1.webp",
+      "/img/products/81-2.webp",
+      "/img/products/81-3.webp"
+    ],
+    "description": "Lenovo Yoga 920 Laptop, Bilgisayar & Tablet kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-09-24T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "82",
+    "name": "XPS 13 9300 Laptop",
+    "brandSlug": "dell",
+    "brandName": "Dell",
+    "categorySlug": "bilgisayar-tablet",
+    "categoryName": "Bilgisayar & Tablet",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 47999.99,
+    "oldPrice": 63890.99,
+    "rating": 3.5,
+    "reviewCount": 476,
+    "freeShipping": true,
+    "stock": 34,
+    "images": [
+      "/img/products/82-1.webp",
+      "/img/products/82-2.webp",
+      "/img/products/82-3.webp"
+    ],
+    "description": "Dell XPS 13 9300 Laptop, Bilgisayar & Tablet kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-03-07T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "83",
+    "name": "Mavi Siyah Kareli Gömlek",
+    "brandSlug": "kuzey-erkek",
+    "brandName": "Kuzey Erkek",
+    "categorySlug": "erkek-giyim",
+    "categoryName": "Erkek Giyim",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 959.99,
+    "oldPrice": 1128.99,
+    "rating": 3.7,
+    "reviewCount": 1887,
+    "freeShipping": true,
+    "stock": 10,
+    "images": [
+      "/img/products/83-1.webp",
+      "/img/products/83-2.webp",
+      "/img/products/83-3.webp"
+    ],
+    "description": "Kuzey Erkek Mavi Siyah Kareli Gömlek, Erkek Giyim kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Beden",
+      "options": [
+        {
+          "value": "S",
+          "inStock": false
+        },
+        {
+          "value": "M",
+          "inStock": true
+        },
+        {
+          "value": "L",
+          "inStock": true
+        },
+        {
+          "value": "XL",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-08-21T00:00:00.000Z",
+    "campaignSlugs": [
+      "sezon-indirimi"
+    ]
+  },
+  {
+    "id": "84",
+    "name": "Baskılı Erkek Tişört",
+    "brandSlug": "gigabyte",
+    "brandName": "Gigabyte",
+    "categorySlug": "erkek-giyim",
+    "categoryName": "Erkek Giyim",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 799.99,
+    "oldPrice": null,
+    "rating": 4.7,
+    "reviewCount": 470,
+    "freeShipping": true,
+    "stock": 30,
+    "images": [
+      "/img/products/84-1.webp",
+      "/img/products/84-2.webp",
+      "/img/products/84-3.webp"
+    ],
+    "description": "Gigabyte Baskılı Erkek Tişört, Erkek Giyim kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Beden",
+      "options": [
+        {
+          "value": "S",
+          "inStock": true
+        },
+        {
+          "value": "M",
+          "inStock": true
+        },
+        {
+          "value": "L",
+          "inStock": true
+        },
+        {
+          "value": "XL",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-08-10T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "85",
+    "name": "Ekose Erkek Gömlek",
+    "brandSlug": "classic-wear",
+    "brandName": "Classic Wear",
+    "categorySlug": "erkek-giyim",
+    "categoryName": "Erkek Giyim",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 1119.99,
+    "oldPrice": null,
+    "rating": 3.7,
+    "reviewCount": 1644,
+    "freeShipping": true,
+    "stock": 29,
+    "images": [
+      "/img/products/85-1.webp",
+      "/img/products/85-2.webp",
+      "/img/products/85-3.webp"
+    ],
+    "description": "Classic Wear Ekose Erkek Gömlek, Erkek Giyim kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Beden",
+      "options": [
+        {
+          "value": "S",
+          "inStock": false
+        },
+        {
+          "value": "M",
+          "inStock": true
+        },
+        {
+          "value": "L",
+          "inStock": false
+        },
+        {
+          "value": "XL",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-09-12T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "86",
+    "name": "Kısa Kollu Erkek Gömlek",
+    "brandSlug": "casual-comfort",
+    "brandName": "Casual Comfort",
+    "categorySlug": "erkek-giyim",
+    "categoryName": "Erkek Giyim",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 639.99,
+    "oldPrice": 778.99,
+    "rating": 4.5,
+    "reviewCount": 1571,
+    "freeShipping": true,
+    "stock": 32,
+    "images": [
+      "/img/products/86-1.webp",
+      "/img/products/86-2.webp",
+      "/img/products/86-3.webp"
+    ],
+    "description": "Casual Comfort Kısa Kollu Erkek Gömlek, Erkek Giyim kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Beden",
+      "options": [
+        {
+          "value": "S",
+          "inStock": true
+        },
+        {
+          "value": "M",
+          "inStock": true
+        },
+        {
+          "value": "L",
+          "inStock": true
+        },
+        {
+          "value": "XL",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-01-07T00:00:00.000Z",
+    "campaignSlugs": [
+      "sezon-indirimi"
+    ]
+  },
+  {
+    "id": "87",
+    "name": "Kareli Erkek Gömlek",
+    "brandSlug": "urban-chic",
+    "brandName": "Urban Chic",
+    "categorySlug": "erkek-giyim",
+    "categoryName": "Erkek Giyim",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 895.99,
+    "oldPrice": null,
+    "rating": 4.4,
+    "reviewCount": 1800,
+    "freeShipping": true,
+    "stock": 3,
+    "images": [
+      "/img/products/87-1.webp",
+      "/img/products/87-2.webp",
+      "/img/products/87-3.webp"
+    ],
+    "description": "Urban Chic Kareli Erkek Gömlek, Erkek Giyim kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Beden",
+      "options": [
+        {
+          "value": "S",
+          "inStock": true
+        },
+        {
+          "value": "M",
+          "inStock": true
+        },
+        {
+          "value": "L",
+          "inStock": true
+        },
+        {
+          "value": "XL",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-04-27T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "88",
+    "name": "Air Jordan 1 Kırmızı Siyah Sneaker",
+    "brandSlug": "nike",
+    "brandName": "Nike",
+    "categorySlug": "ayakkabi",
+    "categoryName": "Ayakkabı",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 4799.99,
+    "oldPrice": 6616.99,
+    "rating": 4.6,
+    "reviewCount": 54,
+    "freeShipping": true,
+    "stock": 16,
+    "images": [
+      "/img/products/88-1.webp",
+      "/img/products/88-2.webp",
+      "/img/products/88-3.webp"
+    ],
+    "description": "Nike Air Jordan 1 Kırmızı Siyah Sneaker, Ayakkabı kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Numara",
+      "options": [
+        {
+          "value": "37",
+          "inStock": true
+        },
+        {
+          "value": "38",
+          "inStock": true
+        },
+        {
+          "value": "39",
+          "inStock": true
+        },
+        {
+          "value": "40",
+          "inStock": true
+        },
+        {
+          "value": "41",
+          "inStock": true
+        },
+        {
+          "value": "42",
+          "inStock": true
+        },
+        {
+          "value": "43",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-09-02T00:00:00.000Z",
+    "campaignSlugs": [
+      "adim-adim"
+    ]
+  },
+  {
+    "id": "89",
+    "name": "Beyzbol Kramponu",
+    "brandSlug": "nike",
+    "brandName": "Nike",
+    "categorySlug": "ayakkabi",
+    "categoryName": "Ayakkabı",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 2559.99,
+    "oldPrice": 3613.99,
+    "rating": 3.4,
+    "reviewCount": 827,
+    "freeShipping": true,
+    "stock": 31,
+    "images": [
+      "/img/products/89-1.webp",
+      "/img/products/89-2.webp",
+      "/img/products/89-3.webp"
+    ],
+    "description": "Nike Beyzbol Kramponu, Ayakkabı kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Numara",
+      "options": [
+        {
+          "value": "37",
+          "inStock": true
+        },
+        {
+          "value": "38",
+          "inStock": true
+        },
+        {
+          "value": "39",
+          "inStock": true
+        },
+        {
+          "value": "40",
+          "inStock": false
+        },
+        {
+          "value": "41",
+          "inStock": false
+        },
+        {
+          "value": "42",
+          "inStock": true
+        },
+        {
+          "value": "43",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-01-08T00:00:00.000Z",
+    "campaignSlugs": [
+      "adim-adim"
+    ]
+  },
+  {
+    "id": "90",
+    "name": "Future Rider Spor Ayakkabı",
+    "brandSlug": "puma",
+    "brandName": "Puma",
+    "categorySlug": "ayakkabi",
+    "categoryName": "Ayakkabı",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 2879.99,
+    "oldPrice": 3332.99,
+    "rating": 3.9,
+    "reviewCount": 1728,
+    "freeShipping": true,
+    "stock": 3,
+    "images": [
+      "/img/products/90-1.webp",
+      "/img/products/90-2.webp",
+      "/img/products/90-3.webp"
+    ],
+    "description": "Puma Future Rider Spor Ayakkabı, Ayakkabı kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Numara",
+      "options": [
+        {
+          "value": "37",
+          "inStock": true
+        },
+        {
+          "value": "38",
+          "inStock": true
+        },
+        {
+          "value": "39",
+          "inStock": true
+        },
+        {
+          "value": "40",
+          "inStock": false
+        },
+        {
+          "value": "41",
+          "inStock": true
+        },
+        {
+          "value": "42",
+          "inStock": true
+        },
+        {
+          "value": "43",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-08-25T00:00:00.000Z",
+    "campaignSlugs": [
+      "adim-adim"
+    ]
+  },
+  {
+    "id": "91",
+    "name": "Kırık Beyaz Kırmızı Sneaker",
+    "brandSlug": "off-white",
+    "brandName": "Off White",
+    "categorySlug": "ayakkabi",
+    "categoryName": "Ayakkabı",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 3839.99,
+    "oldPrice": null,
+    "rating": 4.5,
+    "reviewCount": 58,
+    "freeShipping": true,
+    "stock": 30,
+    "images": [
+      "/img/products/91-1.webp",
+      "/img/products/91-2.webp",
+      "/img/products/91-3.webp"
+    ],
+    "description": "Off White Kırık Beyaz Kırmızı Sneaker, Ayakkabı kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Numara",
+      "options": [
+        {
+          "value": "37",
+          "inStock": true
+        },
+        {
+          "value": "38",
+          "inStock": true
+        },
+        {
+          "value": "39",
+          "inStock": true
+        },
+        {
+          "value": "40",
+          "inStock": true
+        },
+        {
+          "value": "41",
+          "inStock": true
+        },
+        {
+          "value": "42",
+          "inStock": true
+        },
+        {
+          "value": "43",
+          "inStock": false
+        }
+      ]
+    },
+    "createdAt": "2026-05-14T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "92",
+    "name": "Kırık Beyaz Spor Ayakkabı",
+    "brandSlug": "off-white",
+    "brandName": "Off White",
+    "categorySlug": "ayakkabi",
+    "categoryName": "Ayakkabı",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 3519.99,
+    "oldPrice": null,
+    "rating": 3.4,
+    "reviewCount": 1673,
+    "freeShipping": true,
+    "stock": 18,
+    "images": [
+      "/img/products/92-1.webp",
+      "/img/products/92-2.webp",
+      "/img/products/92-3.webp"
+    ],
+    "description": "Off White Kırık Beyaz Spor Ayakkabı, Ayakkabı kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Numara",
+      "options": [
+        {
+          "value": "37",
+          "inStock": true
+        },
+        {
+          "value": "38",
+          "inStock": true
+        },
+        {
+          "value": "39",
+          "inStock": true
+        },
+        {
+          "value": "40",
+          "inStock": true
+        },
+        {
+          "value": "41",
+          "inStock": true
+        },
+        {
+          "value": "42",
+          "inStock": true
+        },
+        {
+          "value": "43",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-09-09T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "93",
+    "name": "Kahverengi Deri Kordonlu Saat",
+    "brandSlug": "zamansiz",
+    "brandName": "Zamansız",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 2879.99,
+    "oldPrice": 3333.99,
+    "rating": 4.5,
+    "reviewCount": 944,
+    "freeShipping": true,
+    "stock": 32,
+    "images": [
+      "/img/products/93-1.webp",
+      "/img/products/93-2.webp",
+      "/img/products/93-3.webp"
+    ],
+    "description": "Zamansız Kahverengi Deri Kordonlu Saat, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-04-06T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "94",
+    "name": "Master Collection Erkek Saat",
+    "brandSlug": "longines",
+    "brandName": "Longines",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 47999.99,
+    "oldPrice": null,
+    "rating": 4,
+    "reviewCount": 1780,
+    "freeShipping": true,
+    "stock": 14,
+    "images": [
+      "/img/products/94-1.webp",
+      "/img/products/94-2.webp",
+      "/img/products/94-3.webp"
+    ],
+    "description": "Longines Master Collection Erkek Saat, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-11-07T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "95",
+    "name": "Cellini Date Siyah Kadranlı Saat",
+    "brandSlug": "rolex",
+    "brandName": "Rolex",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 287999.99,
+    "oldPrice": 370638.99,
+    "rating": 4.6,
+    "reviewCount": 677,
+    "freeShipping": true,
+    "stock": 39,
+    "images": [
+      "/img/products/95-1.webp",
+      "/img/products/95-2.webp",
+      "/img/products/95-3.webp"
+    ],
+    "description": "Rolex Cellini Date Siyah Kadranlı Saat, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-06-07T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "96",
+    "name": "Cellini Moonphase Erkek Saat",
+    "brandSlug": "rolex",
+    "brandName": "Rolex",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 415999.99,
+    "oldPrice": null,
+    "rating": 3.8,
+    "reviewCount": 2198,
+    "freeShipping": true,
+    "stock": 21,
+    "images": [
+      "/img/products/96-1.webp",
+      "/img/products/96-2.webp",
+      "/img/products/96-3.webp"
+    ],
+    "description": "Rolex Cellini Moonphase Erkek Saat, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "97",
+    "name": "Datejust Erkek Saat",
+    "brandSlug": "rolex",
+    "brandName": "Rolex",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 351999.99,
+    "oldPrice": 439339.99,
+    "rating": 4.9,
+    "reviewCount": 1115,
+    "freeShipping": true,
+    "stock": 41,
+    "images": [
+      "/img/products/97-1.webp",
+      "/img/products/97-2.webp",
+      "/img/products/97-3.webp"
+    ],
+    "description": "Rolex Datejust Erkek Saat, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-07-14T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "98",
+    "name": "Submariner Erkek Saat",
+    "brandSlug": "rolex",
+    "brandName": "Rolex",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 447999.99,
+    "oldPrice": null,
+    "rating": 4.1,
+    "reviewCount": 2341,
+    "freeShipping": true,
+    "stock": 25,
+    "images": [
+      "/img/products/98-1.webp",
+      "/img/products/98-2.webp",
+      "/img/products/98-3.webp"
+    ],
+    "description": "Rolex Submariner Erkek Saat, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-04-19T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "99",
+    "name": "Echo Plus Akıllı Hoparlör",
+    "brandSlug": "amazon",
+    "brandName": "Amazon",
+    "categorySlug": "elektronik",
+    "categoryName": "Elektronik Aksesuar",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 3199.99,
+    "oldPrice": 4197.99,
+    "rating": 5,
+    "reviewCount": 1380,
+    "freeShipping": true,
+    "stock": 15,
+    "images": [
+      "/img/products/99-1.webp",
+      "/img/products/99-2.webp"
+    ],
+    "description": "Amazon Echo Plus Akıllı Hoparlör, Elektronik Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-06-28T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "100",
+    "name": "AirPods Kablosuz Kulaklık",
+    "brandSlug": "apple",
+    "brandName": "Apple",
+    "categorySlug": "elektronik",
+    "categoryName": "Elektronik Aksesuar",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 4159.99,
+    "oldPrice": 6201.99,
+    "rating": 4.3,
+    "reviewCount": 770,
+    "freeShipping": true,
+    "stock": 24,
+    "images": [
+      "/img/products/100-1.webp",
+      "/img/products/100-2.webp",
+      "/img/products/100-3.webp"
+    ],
+    "description": "Apple AirPods Kablosuz Kulaklık, Elektronik Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-09-25T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "101",
+    "name": "AirPods Max Gümüş Kulaklık",
+    "brandSlug": "apple",
+    "brandName": "Apple",
+    "categorySlug": "elektronik",
+    "categoryName": "Elektronik Aksesuar",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 17599.99,
+    "oldPrice": 23770.99,
+    "rating": 3.9,
+    "reviewCount": 1265,
+    "freeShipping": true,
+    "stock": 34,
+    "images": [
+      "/img/products/101-1.webp"
+    ],
+    "description": "Apple AirPods Max Gümüş Kulaklık, Elektronik Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-10-31T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "102",
+    "name": "AirPower Kablosuz Şarj Cihazı",
+    "brandSlug": "apple",
+    "brandName": "Apple",
+    "categorySlug": "elektronik",
+    "categoryName": "Elektronik Aksesuar",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 2559.99,
+    "oldPrice": 3229.99,
+    "rating": 4.2,
+    "reviewCount": 1894,
+    "freeShipping": true,
+    "stock": 38,
+    "images": [
+      "/img/products/102-1.webp"
+    ],
+    "description": "Apple AirPower Kablosuz Şarj Cihazı, Elektronik Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-08-28T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "103",
+    "name": "HomePod Mini Akıllı Hoparlör",
+    "brandSlug": "apple",
+    "brandName": "Apple",
+    "categorySlug": "elektronik",
+    "categoryName": "Elektronik Aksesuar",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 3199.99,
+    "oldPrice": null,
+    "rating": 4.7,
+    "reviewCount": 2144,
+    "freeShipping": true,
+    "stock": 31,
+    "images": [
+      "/img/products/103-1.webp"
+    ],
+    "description": "Apple HomePod Mini Akıllı Hoparlör, Elektronik Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-06-15T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "104",
+    "name": "iPhone Şarj Cihazı",
+    "brandSlug": "apple",
+    "brandName": "Apple",
+    "categorySlug": "elektronik",
+    "categoryName": "Elektronik Aksesuar",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 639.99,
+    "oldPrice": 911.99,
+    "rating": 4.8,
+    "reviewCount": 1695,
+    "freeShipping": true,
+    "stock": 22,
+    "images": [
+      "/img/products/104-1.webp",
+      "/img/products/104-2.webp"
+    ],
+    "description": "Apple iPhone Şarj Cihazı, Elektronik Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-08-17T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "105",
+    "name": "MagSafe Taşınabilir Batarya",
+    "brandSlug": "apple",
+    "brandName": "Apple",
+    "categorySlug": "elektronik",
+    "categoryName": "Elektronik Aksesuar",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 3199.99,
+    "oldPrice": 4678.99,
+    "rating": 4.5,
+    "reviewCount": 1170,
+    "freeShipping": true,
+    "stock": 29,
+    "images": [
+      "/img/products/105-1.webp",
+      "/img/products/105-2.webp"
+    ],
+    "description": "Apple MagSafe Taşınabilir Batarya, Elektronik Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-07-04T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "106",
+    "name": "Watch Series 4 Akıllı Saat",
+    "brandSlug": "apple",
+    "brandName": "Apple",
+    "categorySlug": "elektronik",
+    "categoryName": "Elektronik Aksesuar",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 11199.99,
+    "oldPrice": 15639.99,
+    "rating": 4.2,
+    "reviewCount": 1620,
+    "freeShipping": true,
+    "stock": 24,
+    "images": [
+      "/img/products/106-1.webp",
+      "/img/products/106-2.webp",
+      "/img/products/106-3.webp"
+    ],
+    "description": "Apple Watch Series 4 Akıllı Saat, Elektronik Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-01-03T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "107",
+    "name": "Beats Flex Kablosuz Kulaklık",
+    "brandSlug": "beats",
+    "brandName": "Beats",
+    "categorySlug": "elektronik",
+    "categoryName": "Elektronik Aksesuar",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 1599.99,
+    "oldPrice": 2111.99,
+    "rating": 4.5,
+    "reviewCount": 1310,
+    "freeShipping": true,
+    "stock": 3,
+    "images": [
+      "/img/products/107-1.webp"
+    ],
+    "description": "Beats Beats Flex Kablosuz Kulaklık, Elektronik Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-05-31T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "108",
+    "name": "iPhone 12 MagSafe Silikon Kılıf",
+    "brandSlug": "apple",
+    "brandName": "Apple",
+    "categorySlug": "elektronik",
+    "categoryName": "Elektronik Aksesuar",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 959.99,
+    "oldPrice": 1329.99,
+    "rating": 4.3,
+    "reviewCount": 20,
+    "freeShipping": true,
+    "stock": 20,
+    "images": [
+      "/img/products/108-1.webp",
+      "/img/products/108-2.webp",
+      "/img/products/108-3.webp"
+    ],
+    "description": "Apple iPhone 12 MagSafe Silikon Kılıf, Elektronik Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-04-14T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "109",
+    "name": "Monopod Tripod",
+    "brandSlug": "techgear",
+    "brandName": "TechGear",
+    "categorySlug": "elektronik",
+    "categoryName": "Elektronik Aksesuar",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 639.99,
+    "oldPrice": 857.99,
+    "rating": 3.4,
+    "reviewCount": 1065,
+    "freeShipping": true,
+    "stock": 15,
+    "images": [
+      "/img/products/109-1.webp",
+      "/img/products/109-2.webp"
+    ],
+    "description": "TechGear Monopod Tripod, Elektronik Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-06-12T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "110",
+    "name": "Halka Işıklı Telefon Tutucu",
+    "brandSlug": "gadgetmaster",
+    "brandName": "GadgetMaster",
+    "categorySlug": "elektronik",
+    "categoryName": "Elektronik Aksesuar",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 479.99,
+    "oldPrice": 552.99,
+    "rating": 4.1,
+    "reviewCount": 733,
+    "freeShipping": true,
+    "stock": 22,
+    "images": [
+      "/img/products/110-1.webp"
+    ],
+    "description": "GadgetMaster Halka Işıklı Telefon Tutucu, Elektronik Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-07-08T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "111",
+    "name": "Selfie Çubuğu",
+    "brandSlug": "snaptech",
+    "brandName": "SnapTech",
+    "categorySlug": "elektronik",
+    "categoryName": "Elektronik Aksesuar",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 415.99,
+    "oldPrice": null,
+    "rating": 3.9,
+    "reviewCount": 1153,
+    "freeShipping": true,
+    "stock": 25,
+    "images": [
+      "/img/products/111-1.webp"
+    ],
+    "description": "SnapTech Selfie Çubuğu, Elektronik Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-04-26T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "112",
+    "name": "Stüdyo Kamera Ayağı",
+    "brandSlug": "provision",
+    "brandName": "ProVision",
+    "categorySlug": "elektronik",
+    "categoryName": "Elektronik Aksesuar",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 15999.99,
+    "oldPrice": null,
+    "rating": 4.2,
+    "reviewCount": 1333,
+    "freeShipping": true,
+    "stock": 16,
+    "images": [
+      "/img/products/112-1.webp"
+    ],
+    "description": "ProVision Stüdyo Kamera Ayağı, Elektronik Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "118",
+    "name": "Sıvı El Sabunu",
+    "brandSlug": "attitude",
+    "brandName": "Attitude",
+    "categorySlug": "kozmetik",
+    "categoryName": "Kozmetik",
+    "storeSlug": "guzellik-kosesi",
+    "storeName": "Güzellik Köşesi",
+    "price": 287.99,
+    "oldPrice": null,
+    "rating": 4.9,
+    "reviewCount": 166,
+    "freeShipping": false,
+    "stock": 5,
+    "images": [
+      "/img/products/118-1.webp",
+      "/img/products/118-2.webp",
+      "/img/products/118-3.webp"
+    ],
+    "description": "Attitude Sıvı El Sabunu, Kozmetik kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-08-11T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "119",
+    "name": "Shea Yağlı Duş Jeli",
+    "brandSlug": "olay",
+    "brandName": "Olay",
+    "categorySlug": "kozmetik",
+    "categoryName": "Kozmetik",
+    "storeSlug": "guzellik-kosesi",
+    "storeName": "Güzellik Köşesi",
+    "price": 415.99,
+    "oldPrice": null,
+    "rating": 3.5,
+    "reviewCount": 154,
+    "freeShipping": true,
+    "stock": 29,
+    "images": [
+      "/img/products/119-1.webp",
+      "/img/products/119-2.webp",
+      "/img/products/119-3.webp"
+    ],
+    "description": "Olay Shea Yağlı Duş Jeli, Kozmetik kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-09-23T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "120",
+    "name": "Erkek Yüz ve Vücut Losyonu",
+    "brandSlug": "vaseline",
+    "brandName": "Vaseline",
+    "categorySlug": "kozmetik",
+    "categoryName": "Kozmetik",
+    "storeSlug": "guzellik-kosesi",
+    "storeName": "Güzellik Köşesi",
+    "price": 319.99,
+    "oldPrice": 375.99,
+    "rating": 3.5,
+    "reviewCount": 1573,
+    "freeShipping": true,
+    "stock": 34,
+    "images": [
+      "/img/products/120-1.webp",
+      "/img/products/120-2.webp",
+      "/img/products/120-3.webp"
+    ],
+    "description": "Vaseline Erkek Yüz ve Vücut Losyonu, Kozmetik kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-01-26T00:00:00.000Z",
+    "campaignSlugs": [
+      "guzellik-haftasi"
+    ]
+  },
+  {
+    "id": "121",
+    "name": "iPhone 5s",
+    "brandSlug": "apple",
+    "brandName": "Apple",
+    "categorySlug": "telefon",
+    "categoryName": "Cep Telefonu",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 6399.99,
+    "oldPrice": null,
+    "rating": 4.4,
+    "reviewCount": 1879,
+    "freeShipping": true,
+    "stock": 6,
+    "images": [
+      "/img/products/121-1.webp",
+      "/img/products/121-2.webp",
+      "/img/products/121-3.webp"
+    ],
+    "description": "Apple iPhone 5s, Cep Telefonu kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-09-24T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "122",
+    "name": "iPhone 6",
+    "brandSlug": "apple",
+    "brandName": "Apple",
+    "categorySlug": "telefon",
+    "categoryName": "Cep Telefonu",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 9599.99,
+    "oldPrice": null,
+    "rating": 4.6,
+    "reviewCount": 185,
+    "freeShipping": true,
+    "stock": 34,
+    "images": [
+      "/img/products/122-1.webp",
+      "/img/products/122-2.webp",
+      "/img/products/122-3.webp"
+    ],
+    "description": "Apple iPhone 6, Cep Telefonu kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-05-29T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "123",
+    "name": "iPhone 13 Pro",
+    "brandSlug": "apple",
+    "brandName": "Apple",
+    "categorySlug": "telefon",
+    "categoryName": "Cep Telefonu",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 35199.99,
+    "oldPrice": 50099.99,
+    "rating": 3.5,
+    "reviewCount": 1885,
+    "freeShipping": true,
+    "stock": 20,
+    "images": [
+      "/img/products/123-1.webp",
+      "/img/products/123-2.webp",
+      "/img/products/123-3.webp"
+    ],
+    "description": "Apple iPhone 13 Pro, Cep Telefonu kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-09-26T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "124",
+    "name": "iPhone X",
+    "brandSlug": "apple",
+    "brandName": "Apple",
+    "categorySlug": "telefon",
+    "categoryName": "Cep Telefonu",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 28799.99,
+    "oldPrice": 33876.99,
+    "rating": 4.7,
+    "reviewCount": 1049,
+    "freeShipping": true,
+    "stock": 34,
+    "images": [
+      "/img/products/124-1.webp",
+      "/img/products/124-2.webp",
+      "/img/products/124-3.webp"
+    ],
+    "description": "Apple iPhone X, Cep Telefonu kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": false
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-02-02T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "125",
+    "name": "A57 Akıllı Telefon",
+    "brandSlug": "oppo",
+    "brandName": "Oppo",
+    "categorySlug": "telefon",
+    "categoryName": "Cep Telefonu",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 7999.99,
+    "oldPrice": null,
+    "rating": 4.1,
+    "reviewCount": 1901,
+    "freeShipping": true,
+    "stock": 6,
+    "images": [
+      "/img/products/125-1.webp",
+      "/img/products/125-2.webp",
+      "/img/products/125-3.webp"
+    ],
+    "description": "Oppo A57 Akıllı Telefon, Cep Telefonu kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": false
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-06-13T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "126",
+    "name": "F19 Pro Plus Akıllı Telefon",
+    "brandSlug": "oppo",
+    "brandName": "Oppo",
+    "categorySlug": "telefon",
+    "categoryName": "Cep Telefonu",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 12799.99,
+    "oldPrice": 16669.99,
+    "rating": 4.7,
+    "reviewCount": 231,
+    "freeShipping": true,
+    "stock": 22,
+    "images": [
+      "/img/products/126-1.webp",
+      "/img/products/126-2.webp",
+      "/img/products/126-3.webp"
+    ],
+    "description": "Oppo F19 Pro Plus Akıllı Telefon, Cep Telefonu kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-02-05T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "127",
+    "name": "K1 Akıllı Telefon",
+    "brandSlug": "oppo",
+    "brandName": "Oppo",
+    "categorySlug": "telefon",
+    "categoryName": "Cep Telefonu",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 9599.99,
+    "oldPrice": null,
+    "rating": 3.6,
+    "reviewCount": 1157,
+    "freeShipping": true,
+    "stock": 7,
+    "images": [
+      "/img/products/127-1.webp",
+      "/img/products/127-2.webp",
+      "/img/products/127-3.webp"
+    ],
+    "description": "Oppo K1 Akıllı Telefon, Cep Telefonu kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-07-06T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "128",
+    "name": "C35 Akıllı Telefon",
+    "brandSlug": "realme",
+    "brandName": "Realme",
+    "categorySlug": "telefon",
+    "categoryName": "Cep Telefonu",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 4799.99,
+    "oldPrice": 5677.99,
+    "rating": 4.2,
+    "reviewCount": 253,
+    "freeShipping": true,
+    "stock": 24,
+    "images": [
+      "/img/products/128-1.webp",
+      "/img/products/128-2.webp",
+      "/img/products/128-3.webp"
+    ],
+    "description": "Realme C35 Akıllı Telefon, Cep Telefonu kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-04-30T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "129",
+    "name": "X Akıllı Telefon",
+    "brandSlug": "realme",
+    "brandName": "Realme",
+    "categorySlug": "telefon",
+    "categoryName": "Cep Telefonu",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 9599.99,
+    "oldPrice": null,
+    "rating": 3.6,
+    "reviewCount": 1319,
+    "freeShipping": true,
+    "stock": 17,
+    "images": [
+      "/img/products/129-1.webp",
+      "/img/products/129-2.webp",
+      "/img/products/129-3.webp"
+    ],
+    "description": "Realme X Akıllı Telefon, Cep Telefonu kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-04-23T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "130",
+    "name": "XT Akıllı Telefon",
+    "brandSlug": "realme",
+    "brandName": "Realme",
+    "categorySlug": "telefon",
+    "categoryName": "Cep Telefonu",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 11199.99,
+    "oldPrice": 13285.99,
+    "rating": 4.3,
+    "reviewCount": 845,
+    "freeShipping": true,
+    "stock": 16,
+    "images": [
+      "/img/products/130-1.webp",
+      "/img/products/130-2.webp",
+      "/img/products/130-3.webp"
+    ],
+    "description": "Realme XT Akıllı Telefon, Cep Telefonu kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-05-28T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "131",
+    "name": "Galaxy S7",
+    "brandSlug": "samsung",
+    "brandName": "Samsung",
+    "categorySlug": "telefon",
+    "categoryName": "Cep Telefonu",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 9599.99,
+    "oldPrice": null,
+    "rating": 4,
+    "reviewCount": 795,
+    "freeShipping": true,
+    "stock": 20,
+    "images": [
+      "/img/products/131-1.webp",
+      "/img/products/131-2.webp",
+      "/img/products/131-3.webp"
+    ],
+    "description": "Samsung Galaxy S7, Cep Telefonu kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-04-05T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "132",
+    "name": "Galaxy S8",
+    "brandSlug": "samsung",
+    "brandName": "Samsung",
+    "categorySlug": "telefon",
+    "categoryName": "Cep Telefonu",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 15999.99,
+    "oldPrice": 20359.99,
+    "rating": 3.9,
+    "reviewCount": 1046,
+    "freeShipping": true,
+    "stock": 14,
+    "images": [
+      "/img/products/132-1.webp",
+      "/img/products/132-2.webp",
+      "/img/products/132-3.webp"
+    ],
+    "description": "Samsung Galaxy S8, Cep Telefonu kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "133",
+    "name": "Galaxy S10",
+    "brandSlug": "samsung",
+    "brandName": "Samsung",
+    "categorySlug": "telefon",
+    "categoryName": "Cep Telefonu",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 22399.99,
+    "oldPrice": null,
+    "rating": 4.1,
+    "reviewCount": 672,
+    "freeShipping": true,
+    "stock": 41,
+    "images": [
+      "/img/products/133-1.webp",
+      "/img/products/133-2.webp",
+      "/img/products/133-3.webp"
+    ],
+    "description": "Samsung Galaxy S10, Cep Telefonu kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": false
+        }
+      ]
+    },
+    "createdAt": "2026-11-12T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "134",
+    "name": "S1 Akıllı Telefon",
+    "brandSlug": "vivo",
+    "brandName": "Vivo",
+    "categorySlug": "telefon",
+    "categoryName": "Cep Telefonu",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 7999.99,
+    "oldPrice": null,
+    "rating": 3.8,
+    "reviewCount": 2344,
+    "freeShipping": true,
+    "stock": 40,
+    "images": [
+      "/img/products/134-1.webp",
+      "/img/products/134-2.webp",
+      "/img/products/134-3.webp"
+    ],
+    "description": "Vivo S1 Akıllı Telefon, Cep Telefonu kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": false
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-11-23T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "135",
+    "name": "V9 Akıllı Telefon",
+    "brandSlug": "vivo",
+    "brandName": "Vivo",
+    "categorySlug": "telefon",
+    "categoryName": "Cep Telefonu",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 9599.99,
+    "oldPrice": null,
+    "rating": 5,
+    "reviewCount": 2231,
+    "freeShipping": true,
+    "stock": 41,
+    "images": [
+      "/img/products/135-1.webp",
+      "/img/products/135-2.webp",
+      "/img/products/135-3.webp"
+    ],
+    "description": "Vivo V9 Akıllı Telefon, Cep Telefonu kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-02-28T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "136",
+    "name": "X21 Akıllı Telefon",
+    "brandSlug": "vivo",
+    "brandName": "Vivo",
+    "categorySlug": "telefon",
+    "categoryName": "Cep Telefonu",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 15999.99,
+    "oldPrice": null,
+    "rating": 4.9,
+    "reviewCount": 2310,
+    "freeShipping": true,
+    "stock": 9,
+    "images": [
+      "/img/products/136-1.webp",
+      "/img/products/136-2.webp",
+      "/img/products/136-3.webp"
+    ],
+    "description": "Vivo X21 Akıllı Telefon, Cep Telefonu kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-01-23T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "137",
+    "name": "Amerikan Futbolu Topu",
+    "brandSlug": "sporium",
+    "brandName": "Sporium",
+    "categorySlug": "spor-outdoor",
+    "categoryName": "Spor & Outdoor",
+    "storeSlug": "spor-noktasi",
+    "storeName": "Spor Noktası",
+    "price": 639.99,
+    "oldPrice": 943.99,
+    "rating": 4.9,
+    "reviewCount": 417,
+    "freeShipping": true,
+    "stock": 5,
+    "images": [
+      "/img/products/137-1.webp"
+    ],
+    "description": "Sporium Amerikan Futbolu Topu, Spor & Outdoor kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-01-05T00:00:00.000Z",
+    "campaignSlugs": [
+      "spor-zamani"
+    ]
+  },
+  {
+    "id": "138",
+    "name": "Beyzbol Topu",
+    "brandSlug": "sporium",
+    "brandName": "Sporium",
+    "categorySlug": "spor-outdoor",
+    "categoryName": "Spor & Outdoor",
+    "storeSlug": "spor-noktasi",
+    "storeName": "Spor Noktası",
+    "price": 287.99,
+    "oldPrice": 427.99,
+    "rating": 3.7,
+    "reviewCount": 160,
+    "freeShipping": false,
+    "stock": 3,
+    "images": [
+      "/img/products/138-1.webp"
+    ],
+    "description": "Sporium Beyzbol Topu, Spor & Outdoor kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-05-08T00:00:00.000Z",
+    "campaignSlugs": [
+      "spor-zamani"
+    ]
+  },
+  {
+    "id": "139",
+    "name": "Beyzbol Eldiveni",
+    "brandSlug": "sporium",
+    "brandName": "Sporium",
+    "categorySlug": "spor-outdoor",
+    "categoryName": "Spor & Outdoor",
+    "storeSlug": "spor-noktasi",
+    "storeName": "Spor Noktası",
+    "price": 799.99,
+    "oldPrice": 967.99,
+    "rating": 3.5,
+    "reviewCount": 33,
+    "freeShipping": true,
+    "stock": 17,
+    "images": [
+      "/img/products/139-1.webp",
+      "/img/products/139-2.webp",
+      "/img/products/139-3.webp"
+    ],
+    "description": "Sporium Beyzbol Eldiveni, Spor & Outdoor kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-01-08T00:00:00.000Z",
+    "campaignSlugs": [
+      "spor-zamani"
+    ]
+  },
+  {
+    "id": "140",
+    "name": "Basketbol Topu",
+    "brandSlug": "sporium",
+    "brandName": "Sporium",
+    "categorySlug": "spor-outdoor",
+    "categoryName": "Spor & Outdoor",
+    "storeSlug": "spor-noktasi",
+    "storeName": "Spor Noktası",
+    "price": 479.99,
+    "oldPrice": null,
+    "rating": 3.4,
+    "reviewCount": 902,
+    "freeShipping": true,
+    "stock": 3,
+    "images": [
+      "/img/products/140-1.webp"
+    ],
+    "description": "Sporium Basketbol Topu, Spor & Outdoor kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-08-31T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "141",
+    "name": "Basketbol Potası",
+    "brandSlug": "sporium",
+    "brandName": "Sporium",
+    "categorySlug": "spor-outdoor",
+    "categoryName": "Spor & Outdoor",
+    "storeSlug": "spor-noktasi",
+    "storeName": "Spor Noktası",
+    "price": 1279.99,
+    "oldPrice": null,
+    "rating": 4,
+    "reviewCount": 60,
+    "freeShipping": true,
+    "stock": 31,
+    "images": [
+      "/img/products/141-1.webp"
+    ],
+    "description": "Sporium Basketbol Potası, Spor & Outdoor kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-10-24T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "142",
+    "name": "Kriket Topu",
+    "brandSlug": "sporium",
+    "brandName": "Sporium",
+    "categorySlug": "spor-outdoor",
+    "categoryName": "Spor & Outdoor",
+    "storeSlug": "spor-noktasi",
+    "storeName": "Spor Noktası",
+    "price": 415.99,
+    "oldPrice": null,
+    "rating": 3.4,
+    "reviewCount": 1714,
+    "freeShipping": true,
+    "stock": 37,
+    "images": [
+      "/img/products/142-1.webp"
+    ],
+    "description": "Sporium Kriket Topu, Spor & Outdoor kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-06-12T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "143",
+    "name": "Kriket Sopası",
+    "brandSlug": "sporium",
+    "brandName": "Sporium",
+    "categorySlug": "spor-outdoor",
+    "categoryName": "Spor & Outdoor",
+    "storeSlug": "spor-noktasi",
+    "storeName": "Spor Noktası",
+    "price": 959.99,
+    "oldPrice": null,
+    "rating": 4.5,
+    "reviewCount": 2100,
+    "freeShipping": true,
+    "stock": 22,
+    "images": [
+      "/img/products/143-1.webp"
+    ],
+    "description": "Sporium Kriket Sopası, Spor & Outdoor kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-09-12T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "144",
+    "name": "Kriket Kaskı",
+    "brandSlug": "sporium",
+    "brandName": "Sporium",
+    "categorySlug": "spor-outdoor",
+    "categoryName": "Spor & Outdoor",
+    "storeSlug": "spor-noktasi",
+    "storeName": "Spor Noktası",
+    "price": 1439.99,
+    "oldPrice": null,
+    "rating": 4.8,
+    "reviewCount": 1152,
+    "freeShipping": true,
+    "stock": 32,
+    "images": [
+      "/img/products/144-1.webp",
+      "/img/products/144-2.webp",
+      "/img/products/144-3.webp"
+    ],
+    "description": "Sporium Kriket Kaskı, Spor & Outdoor kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-09-06T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "145",
+    "name": "Kriket Kalesi",
+    "brandSlug": "sporium",
+    "brandName": "Sporium",
+    "categorySlug": "spor-outdoor",
+    "categoryName": "Spor & Outdoor",
+    "storeSlug": "spor-noktasi",
+    "storeName": "Spor Noktası",
+    "price": 959.99,
+    "oldPrice": 1396.99,
+    "rating": 4.2,
+    "reviewCount": 1800,
+    "freeShipping": true,
+    "stock": 32,
+    "images": [
+      "/img/products/145-1.webp"
+    ],
+    "description": "Sporium Kriket Kalesi, Spor & Outdoor kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-11-03T00:00:00.000Z",
+    "campaignSlugs": [
+      "spor-zamani"
+    ]
+  },
+  {
+    "id": "146",
+    "name": "Badminton Topu",
+    "brandSlug": "sporium",
+    "brandName": "Sporium",
+    "categorySlug": "spor-outdoor",
+    "categoryName": "Spor & Outdoor",
+    "storeSlug": "spor-noktasi",
+    "storeName": "Spor Noktası",
+    "price": 191.99,
+    "oldPrice": 252.99,
+    "rating": 4.6,
+    "reviewCount": 1762,
+    "freeShipping": false,
+    "stock": 39,
+    "images": [
+      "/img/products/146-1.webp"
+    ],
+    "description": "Sporium Badminton Topu, Spor & Outdoor kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-11-03T00:00:00.000Z",
+    "campaignSlugs": [
+      "spor-zamani"
+    ]
+  },
+  {
+    "id": "147",
+    "name": "Futbol Topu",
+    "brandSlug": "sporium",
+    "brandName": "Sporium",
+    "categorySlug": "spor-outdoor",
+    "categoryName": "Spor & Outdoor",
+    "storeSlug": "spor-noktasi",
+    "storeName": "Spor Noktası",
+    "price": 575.99,
+    "oldPrice": 812.99,
+    "rating": 4.6,
+    "reviewCount": 2170,
+    "freeShipping": true,
+    "stock": 39,
+    "images": [
+      "/img/products/147-1.webp"
+    ],
+    "description": "Sporium Futbol Topu, Spor & Outdoor kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-07-13T00:00:00.000Z",
+    "campaignSlugs": [
+      "spor-zamani"
+    ]
+  },
+  {
+    "id": "148",
+    "name": "Golf Topu",
+    "brandSlug": "sporium",
+    "brandName": "Sporium",
+    "categorySlug": "spor-outdoor",
+    "categoryName": "Spor & Outdoor",
+    "storeSlug": "spor-noktasi",
+    "storeName": "Spor Noktası",
+    "price": 319.99,
+    "oldPrice": 449.99,
+    "rating": 4.8,
+    "reviewCount": 2168,
+    "freeShipping": true,
+    "stock": 25,
+    "images": [
+      "/img/products/148-1.webp"
+    ],
+    "description": "Sporium Golf Topu, Spor & Outdoor kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-08-28T00:00:00.000Z",
+    "campaignSlugs": [
+      "spor-zamani"
+    ]
+  },
+  {
+    "id": "149",
+    "name": "Demir Golf Sopası",
+    "brandSlug": "sporium",
+    "brandName": "Sporium",
+    "categorySlug": "spor-outdoor",
+    "categoryName": "Spor & Outdoor",
+    "storeSlug": "spor-noktasi",
+    "storeName": "Spor Noktası",
+    "price": 1599.99,
+    "oldPrice": 2344.99,
+    "rating": 4.8,
+    "reviewCount": 1370,
+    "freeShipping": true,
+    "stock": 31,
+    "images": [
+      "/img/products/149-1.webp"
+    ],
+    "description": "Sporium Demir Golf Sopası, Spor & Outdoor kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-09-16T00:00:00.000Z",
+    "campaignSlugs": [
+      "spor-zamani"
+    ]
+  },
+  {
+    "id": "150",
+    "name": "Metal Beyzbol Sopası",
+    "brandSlug": "sporium",
+    "brandName": "Sporium",
+    "categorySlug": "spor-outdoor",
+    "categoryName": "Spor & Outdoor",
+    "storeSlug": "spor-noktasi",
+    "storeName": "Spor Noktası",
+    "price": 959.99,
+    "oldPrice": 1406.99,
+    "rating": 4.3,
+    "reviewCount": 1695,
+    "freeShipping": true,
+    "stock": 33,
+    "images": [
+      "/img/products/150-1.webp"
+    ],
+    "description": "Sporium Metal Beyzbol Sopası, Spor & Outdoor kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-12-04T00:00:00.000Z",
+    "campaignSlugs": [
+      "spor-zamani"
+    ]
+  },
+  {
+    "id": "151",
+    "name": "Tenis Topu",
+    "brandSlug": "sporium",
+    "brandName": "Sporium",
+    "categorySlug": "spor-outdoor",
+    "categoryName": "Spor & Outdoor",
+    "storeSlug": "spor-noktasi",
+    "storeName": "Spor Noktası",
+    "price": 223.99,
+    "oldPrice": 301.99,
+    "rating": 4.5,
+    "reviewCount": 1830,
+    "freeShipping": false,
+    "stock": 42,
+    "images": [
+      "/img/products/151-1.webp"
+    ],
+    "description": "Sporium Tenis Topu, Spor & Outdoor kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-07-30T00:00:00.000Z",
+    "campaignSlugs": [
+      "spor-zamani"
+    ]
+  },
+  {
+    "id": "152",
+    "name": "Tenis Raketi",
+    "brandSlug": "sporium",
+    "brandName": "Sporium",
+    "categorySlug": "spor-outdoor",
+    "categoryName": "Spor & Outdoor",
+    "storeSlug": "spor-noktasi",
+    "storeName": "Spor Noktası",
+    "price": 1599.99,
+    "oldPrice": 2233.99,
+    "rating": 4.6,
+    "reviewCount": 2390,
+    "freeShipping": true,
+    "stock": 27,
+    "images": [
+      "/img/products/152-1.webp"
+    ],
+    "description": "Sporium Tenis Raketi, Spor & Outdoor kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-10-10T00:00:00.000Z",
+    "campaignSlugs": [
+      "spor-zamani"
+    ]
+  },
+  {
+    "id": "153",
+    "name": "Voleybol Topu",
+    "brandSlug": "sporium",
+    "brandName": "Sporium",
+    "categorySlug": "spor-outdoor",
+    "categoryName": "Spor & Outdoor",
+    "storeSlug": "spor-noktasi",
+    "storeName": "Spor Noktası",
+    "price": 383.99,
+    "oldPrice": 543.99,
+    "rating": 5,
+    "reviewCount": 1487,
+    "freeShipping": true,
+    "stock": 36,
+    "images": [
+      "/img/products/153-1.webp"
+    ],
+    "description": "Sporium Voleybol Topu, Spor & Outdoor kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-04-03T00:00:00.000Z",
+    "campaignSlugs": [
+      "spor-zamani"
+    ]
+  },
+  {
+    "id": "154",
+    "name": "Siyah Güneş Gözlüğü",
+    "brandSlug": "zamansiz",
+    "brandName": "Zamansız",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 959.99,
+    "oldPrice": 1437.99,
+    "rating": 4.4,
+    "reviewCount": 2002,
+    "freeShipping": true,
+    "stock": 13,
+    "images": [
+      "/img/products/154-1.webp",
+      "/img/products/154-2.webp",
+      "/img/products/154-3.webp"
+    ],
+    "description": "Zamansız Siyah Güneş Gözlüğü, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-06-23T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "155",
+    "name": "Klasik Güneş Gözlüğü",
+    "brandSlug": "zamansiz",
+    "brandName": "Zamansız",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 799.99,
+    "oldPrice": 1092.99,
+    "rating": 4.7,
+    "reviewCount": 658,
+    "freeShipping": true,
+    "stock": 23,
+    "images": [
+      "/img/products/155-1.webp",
+      "/img/products/155-2.webp",
+      "/img/products/155-3.webp"
+    ],
+    "description": "Zamansız Klasik Güneş Gözlüğü, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-07-19T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "156",
+    "name": "Yeşil Siyah Gözlük",
+    "brandSlug": "zamansiz",
+    "brandName": "Zamansız",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 1119.99,
+    "oldPrice": 1613.99,
+    "rating": 3.8,
+    "reviewCount": 1230,
+    "freeShipping": true,
+    "stock": 26,
+    "images": [
+      "/img/products/156-1.webp",
+      "/img/products/156-2.webp",
+      "/img/products/156-3.webp"
+    ],
+    "description": "Zamansız Yeşil Siyah Gözlük, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-07-11T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "157",
+    "name": "Parti Gözlüğü",
+    "brandSlug": "zamansiz",
+    "brandName": "Zamansız",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 639.99,
+    "oldPrice": 796.99,
+    "rating": 4.2,
+    "reviewCount": 1416,
+    "freeShipping": true,
+    "stock": 25,
+    "images": [
+      "/img/products/157-1.webp",
+      "/img/products/157-2.webp",
+      "/img/products/157-3.webp"
+    ],
+    "description": "Zamansız Parti Gözlüğü, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-04-24T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "158",
+    "name": "Güneş Gözlüğü",
+    "brandSlug": "zamansiz",
+    "brandName": "Zamansız",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 735.99,
+    "oldPrice": null,
+    "rating": 4.3,
+    "reviewCount": 1357,
+    "freeShipping": true,
+    "stock": 16,
+    "images": [
+      "/img/products/158-1.webp",
+      "/img/products/158-2.webp",
+      "/img/products/158-3.webp"
+    ],
+    "description": "Zamansız Güneş Gözlüğü, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-04-19T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "159",
+    "name": "iPad Mini 2021",
+    "brandSlug": "apple",
+    "brandName": "Apple",
+    "categorySlug": "bilgisayar-tablet",
+    "categoryName": "Bilgisayar & Tablet",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 15999.99,
+    "oldPrice": 21692.99,
+    "rating": 4.3,
+    "reviewCount": 803,
+    "freeShipping": true,
+    "stock": 15,
+    "images": [
+      "/img/products/159-1.webp",
+      "/img/products/159-2.webp",
+      "/img/products/159-3.webp"
+    ],
+    "description": "Apple iPad Mini 2021, Bilgisayar & Tablet kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-05-30T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "160",
+    "name": "Galaxy Tab S8 Plus",
+    "brandSlug": "samsung",
+    "brandName": "Samsung",
+    "categorySlug": "bilgisayar-tablet",
+    "categoryName": "Bilgisayar & Tablet",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 19199.99,
+    "oldPrice": 25866.99,
+    "rating": 3.9,
+    "reviewCount": 772,
+    "freeShipping": true,
+    "stock": 20,
+    "images": [
+      "/img/products/160-1.webp",
+      "/img/products/160-2.webp",
+      "/img/products/160-3.webp"
+    ],
+    "description": "Samsung Galaxy Tab S8 Plus, Bilgisayar & Tablet kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-05-04T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "161",
+    "name": "Galaxy Tab Beyaz",
+    "brandSlug": "samsung",
+    "brandName": "Samsung",
+    "categorySlug": "bilgisayar-tablet",
+    "categoryName": "Bilgisayar & Tablet",
+    "storeSlug": "teknoloji-pazari",
+    "storeName": "Teknoloji Pazarı",
+    "price": 11199.99,
+    "oldPrice": 14183.99,
+    "rating": 3.9,
+    "reviewCount": 1063,
+    "freeShipping": true,
+    "stock": 17,
+    "images": [
+      "/img/products/161-1.webp",
+      "/img/products/161-2.webp",
+      "/img/products/161-3.webp"
+    ],
+    "description": "Samsung Galaxy Tab Beyaz, Bilgisayar & Tablet kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Kapasite",
+      "options": [
+        {
+          "value": "128 GB",
+          "inStock": true
+        },
+        {
+          "value": "256 GB",
+          "inStock": true
+        },
+        {
+          "value": "512 GB",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-07-10T00:00:00.000Z",
+    "campaignSlugs": [
+      "teknoloji-gunleri"
+    ]
+  },
+  {
+    "id": "162",
+    "name": "Mavi Elbise",
+    "brandSlug": "modaline",
+    "brandName": "Modaline",
+    "categorySlug": "kadin-giyim",
+    "categoryName": "Kadın Giyim",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 959.99,
+    "oldPrice": null,
+    "rating": 4.1,
+    "reviewCount": 874,
+    "freeShipping": true,
+    "stock": 25,
+    "images": [
+      "/img/products/162-1.webp",
+      "/img/products/162-2.webp",
+      "/img/products/162-3.webp"
+    ],
+    "description": "Modaline Mavi Elbise, Kadın Giyim kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Beden",
+      "options": [
+        {
+          "value": "S",
+          "inStock": true
+        },
+        {
+          "value": "M",
+          "inStock": true
+        },
+        {
+          "value": "L",
+          "inStock": false
+        },
+        {
+          "value": "XL",
+          "inStock": false
+        }
+      ]
+    },
+    "createdAt": "2026-11-10T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "163",
+    "name": "Yazlık Kız Elbisesi",
+    "brandSlug": "lavin-studio",
+    "brandName": "Lavin Studio",
+    "categorySlug": "kadin-giyim",
+    "categoryName": "Kadın Giyim",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 639.99,
+    "oldPrice": null,
+    "rating": 4,
+    "reviewCount": 1351,
+    "freeShipping": true,
+    "stock": 39,
+    "images": [
+      "/img/products/163-1.webp",
+      "/img/products/163-2.webp",
+      "/img/products/163-3.webp"
+    ],
+    "description": "Lavin Studio Yazlık Kız Elbisesi, Kadın Giyim kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Beden",
+      "options": [
+        {
+          "value": "S",
+          "inStock": true
+        },
+        {
+          "value": "M",
+          "inStock": true
+        },
+        {
+          "value": "L",
+          "inStock": true
+        },
+        {
+          "value": "XL",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-06-27T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "164",
+    "name": "Gri Elbise",
+    "brandSlug": "modaline",
+    "brandName": "Modaline",
+    "categorySlug": "kadin-giyim",
+    "categoryName": "Kadın Giyim",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 1119.99,
+    "oldPrice": null,
+    "rating": 4.3,
+    "reviewCount": 2218,
+    "freeShipping": true,
+    "stock": 23,
+    "images": [
+      "/img/products/164-1.webp",
+      "/img/products/164-2.webp",
+      "/img/products/164-3.webp"
+    ],
+    "description": "Modaline Gri Elbise, Kadın Giyim kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Beden",
+      "options": [
+        {
+          "value": "S",
+          "inStock": true
+        },
+        {
+          "value": "M",
+          "inStock": true
+        },
+        {
+          "value": "L",
+          "inStock": false
+        },
+        {
+          "value": "XL",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-05-15T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "165",
+    "name": "Kısa Elbise",
+    "brandSlug": "lavin-studio",
+    "brandName": "Lavin Studio",
+    "categorySlug": "kadin-giyim",
+    "categoryName": "Kadın Giyim",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 799.99,
+    "oldPrice": null,
+    "rating": 4.9,
+    "reviewCount": 1258,
+    "freeShipping": true,
+    "stock": 18,
+    "images": [
+      "/img/products/165-1.webp",
+      "/img/products/165-2.webp",
+      "/img/products/165-3.webp"
+    ],
+    "description": "Lavin Studio Kısa Elbise, Kadın Giyim kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Beden",
+      "options": [
+        {
+          "value": "S",
+          "inStock": true
+        },
+        {
+          "value": "M",
+          "inStock": true
+        },
+        {
+          "value": "L",
+          "inStock": true
+        },
+        {
+          "value": "XL",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-02-19T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "166",
+    "name": "Ekose Elbise",
+    "brandSlug": "modaline",
+    "brandName": "Modaline",
+    "categorySlug": "kadin-giyim",
+    "categoryName": "Kadın Giyim",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 1279.99,
+    "oldPrice": 1884.99,
+    "rating": 4.2,
+    "reviewCount": 956,
+    "freeShipping": true,
+    "stock": 8,
+    "images": [
+      "/img/products/166-1.webp",
+      "/img/products/166-2.webp",
+      "/img/products/166-3.webp"
+    ],
+    "description": "Modaline Ekose Elbise, Kadın Giyim kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Beden",
+      "options": [
+        {
+          "value": "S",
+          "inStock": true
+        },
+        {
+          "value": "M",
+          "inStock": false
+        },
+        {
+          "value": "L",
+          "inStock": false
+        },
+        {
+          "value": "XL",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-01-02T00:00:00.000Z",
+    "campaignSlugs": [
+      "sezon-indirimi"
+    ]
+  },
+  {
+    "id": "172",
+    "name": "Mavi Kadın El Çantası",
+    "brandSlug": "lavin-studio",
+    "brandName": "Lavin Studio",
+    "categorySlug": "canta",
+    "categoryName": "Çanta",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 1599.99,
+    "oldPrice": null,
+    "rating": 4.9,
+    "reviewCount": 2169,
+    "freeShipping": true,
+    "stock": 33,
+    "images": [
+      "/img/products/172-1.webp",
+      "/img/products/172-2.webp",
+      "/img/products/172-3.webp"
+    ],
+    "description": "Lavin Studio Mavi Kadın El Çantası, Çanta kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-08-04T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "173",
+    "name": "Deri Kadın Çantası",
+    "brandSlug": "heshe",
+    "brandName": "Heshe",
+    "categorySlug": "canta",
+    "categoryName": "Çanta",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 4159.99,
+    "oldPrice": null,
+    "rating": 4.8,
+    "reviewCount": 1805,
+    "freeShipping": true,
+    "stock": 28,
+    "images": [
+      "/img/products/173-1.webp",
+      "/img/products/173-2.webp",
+      "/img/products/173-3.webp"
+    ],
+    "description": "Heshe Deri Kadın Çantası, Çanta kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-06-27T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "174",
+    "name": "Kadın Omuz Çantası",
+    "brandSlug": "prada",
+    "brandName": "Prada",
+    "categorySlug": "canta",
+    "categoryName": "Çanta",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 19199.99,
+    "oldPrice": 28140.99,
+    "rating": 4.6,
+    "reviewCount": 1527,
+    "freeShipping": true,
+    "stock": 23,
+    "images": [
+      "/img/products/174-1.webp",
+      "/img/products/174-2.webp",
+      "/img/products/174-3.webp"
+    ],
+    "description": "Prada Kadın Omuz Çantası, Çanta kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-06-16T00:00:00.000Z",
+    "campaignSlugs": [
+      "adim-adim"
+    ]
+  },
+  {
+    "id": "175",
+    "name": "Beyaz Suni Deri Sırt Çantası",
+    "brandSlug": "urban-chic",
+    "brandName": "Urban Chic",
+    "categorySlug": "canta",
+    "categoryName": "Çanta",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 1279.99,
+    "oldPrice": 1807.99,
+    "rating": 4.4,
+    "reviewCount": 1255,
+    "freeShipping": true,
+    "stock": 22,
+    "images": [
+      "/img/products/175-1.webp",
+      "/img/products/175-2.webp",
+      "/img/products/175-3.webp"
+    ],
+    "description": "Urban Chic Beyaz Suni Deri Sırt Çantası, Çanta kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-06-15T00:00:00.000Z",
+    "campaignSlugs": [
+      "adim-adim"
+    ]
+  },
+  {
+    "id": "176",
+    "name": "Siyah Kadın El Çantası",
+    "brandSlug": "elegance-collection",
+    "brandName": "Elegance Collection",
+    "categorySlug": "canta",
+    "categoryName": "Çanta",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 1919.99,
+    "oldPrice": 2633.99,
+    "rating": 4.2,
+    "reviewCount": 1179,
+    "freeShipping": true,
+    "stock": 22,
+    "images": [
+      "/img/products/176-1.webp",
+      "/img/products/176-2.webp",
+      "/img/products/176-3.webp"
+    ],
+    "description": "Elegance Collection Siyah Kadın El Çantası, Çanta kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-02-28T00:00:00.000Z",
+    "campaignSlugs": [
+      "adim-adim"
+    ]
+  },
+  {
+    "id": "177",
+    "name": "Siyah Abiye Elbise",
+    "brandSlug": "lavin-studio",
+    "brandName": "Lavin Studio",
+    "categorySlug": "kadin-giyim",
+    "categoryName": "Kadın Giyim",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 4159.99,
+    "oldPrice": 5542.99,
+    "rating": 4.2,
+    "reviewCount": 1174,
+    "freeShipping": true,
+    "stock": 9,
+    "images": [
+      "/img/products/177-1.webp",
+      "/img/products/177-2.webp",
+      "/img/products/177-3.webp"
+    ],
+    "description": "Lavin Studio Siyah Abiye Elbise, Kadın Giyim kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Beden",
+      "options": [
+        {
+          "value": "S",
+          "inStock": true
+        },
+        {
+          "value": "M",
+          "inStock": true
+        },
+        {
+          "value": "L",
+          "inStock": true
+        },
+        {
+          "value": "XL",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-11-15T00:00:00.000Z",
+    "campaignSlugs": [
+      "sezon-indirimi"
+    ]
+  },
+  {
+    "id": "178",
+    "name": "Deri Korseli Etek Takım",
+    "brandSlug": "modaline",
+    "brandName": "Modaline",
+    "categorySlug": "kadin-giyim",
+    "categoryName": "Kadın Giyim",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 2879.99,
+    "oldPrice": 3804.99,
+    "rating": 4.2,
+    "reviewCount": 419,
+    "freeShipping": true,
+    "stock": 40,
+    "images": [
+      "/img/products/178-1.webp",
+      "/img/products/178-2.webp",
+      "/img/products/178-3.webp"
+    ],
+    "description": "Modaline Deri Korseli Etek Takım, Kadın Giyim kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Beden",
+      "options": [
+        {
+          "value": "S",
+          "inStock": true
+        },
+        {
+          "value": "M",
+          "inStock": true
+        },
+        {
+          "value": "L",
+          "inStock": true
+        },
+        {
+          "value": "XL",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-04-18T00:00:00.000Z",
+    "campaignSlugs": [
+      "sezon-indirimi"
+    ]
+  },
+  {
+    "id": "179",
+    "name": "Korseli Siyah Etek Takım",
+    "brandSlug": "lavin-studio",
+    "brandName": "Lavin Studio",
+    "categorySlug": "kadin-giyim",
+    "categoryName": "Kadın Giyim",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 2559.99,
+    "oldPrice": 3380.99,
+    "rating": 3.7,
+    "reviewCount": 2253,
+    "freeShipping": true,
+    "stock": 15,
+    "images": [
+      "/img/products/179-1.webp",
+      "/img/products/179-2.webp",
+      "/img/products/179-3.webp"
+    ],
+    "description": "Lavin Studio Korseli Siyah Etek Takım, Kadın Giyim kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Beden",
+      "options": [
+        {
+          "value": "S",
+          "inStock": true
+        },
+        {
+          "value": "M",
+          "inStock": true
+        },
+        {
+          "value": "L",
+          "inStock": true
+        },
+        {
+          "value": "XL",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-03-20T00:00:00.000Z",
+    "campaignSlugs": [
+      "sezon-indirimi"
+    ]
+  },
+  {
+    "id": "180",
+    "name": "Puantiyeli Elbise",
+    "brandSlug": "modaline",
+    "brandName": "Modaline",
+    "categorySlug": "kadin-giyim",
+    "categoryName": "Kadın Giyim",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 1599.99,
+    "oldPrice": 1936.99,
+    "rating": 4.9,
+    "reviewCount": 764,
+    "freeShipping": true,
+    "stock": 12,
+    "images": [
+      "/img/products/180-1.webp",
+      "/img/products/180-2.webp",
+      "/img/products/180-3.webp"
+    ],
+    "description": "Modaline Puantiyeli Elbise, Kadın Giyim kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Beden",
+      "options": [
+        {
+          "value": "S",
+          "inStock": true
+        },
+        {
+          "value": "M",
+          "inStock": true
+        },
+        {
+          "value": "L",
+          "inStock": true
+        },
+        {
+          "value": "XL",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-08-26T00:00:00.000Z",
+    "campaignSlugs": [
+      "sezon-indirimi"
+    ]
+  },
+  {
+    "id": "181",
+    "name": "Kırmızı Siyah Takım",
+    "brandSlug": "lavin-studio",
+    "brandName": "Lavin Studio",
+    "categorySlug": "kadin-giyim",
+    "categoryName": "Kadın Giyim",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 5759.99,
+    "oldPrice": null,
+    "rating": 3.9,
+    "reviewCount": 558,
+    "freeShipping": true,
+    "stock": 30,
+    "images": [
+      "/img/products/181-1.webp",
+      "/img/products/181-2.webp",
+      "/img/products/181-3.webp"
+    ],
+    "description": "Lavin Studio Kırmızı Siyah Takım, Kadın Giyim kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Beden",
+      "options": [
+        {
+          "value": "S",
+          "inStock": true
+        },
+        {
+          "value": "M",
+          "inStock": true
+        },
+        {
+          "value": "L",
+          "inStock": true
+        },
+        {
+          "value": "XL",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-03-21T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "182",
+    "name": "Yeşil Kristal Küpe",
+    "brandSlug": "zamansiz",
+    "brandName": "Zamansız",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 959.99,
+    "oldPrice": 1209.99,
+    "rating": 3.8,
+    "reviewCount": 1680,
+    "freeShipping": true,
+    "stock": 12,
+    "images": [
+      "/img/products/182-1.webp",
+      "/img/products/182-2.webp",
+      "/img/products/182-3.webp"
+    ],
+    "description": "Zamansız Yeşil Kristal Küpe, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-10-18T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "183",
+    "name": "Yeşil Oval Küpe",
+    "brandSlug": "zamansiz",
+    "brandName": "Zamansız",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 799.99,
+    "oldPrice": null,
+    "rating": 4.5,
+    "reviewCount": 565,
+    "freeShipping": true,
+    "stock": 37,
+    "images": [
+      "/img/products/183-1.webp",
+      "/img/products/183-2.webp",
+      "/img/products/183-3.webp"
+    ],
+    "description": "Zamansız Yeşil Oval Küpe, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-04-10T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "184",
+    "name": "Tropik Desenli Küpe",
+    "brandSlug": "zamansiz",
+    "brandName": "Zamansız",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 639.99,
+    "oldPrice": null,
+    "rating": 3.8,
+    "reviewCount": 2055,
+    "freeShipping": true,
+    "stock": 14,
+    "images": [
+      "/img/products/184-1.webp",
+      "/img/products/184-2.webp",
+      "/img/products/184-3.webp"
+    ],
+    "description": "Zamansız Tropik Desenli Küpe, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-10-30T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "185",
+    "name": "Siyah Kahverengi Terlik",
+    "brandSlug": "comfort-trends",
+    "brandName": "Comfort Trends",
+    "categorySlug": "ayakkabi",
+    "categoryName": "Ayakkabı",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 639.99,
+    "oldPrice": 787.99,
+    "rating": 4.8,
+    "reviewCount": 705,
+    "freeShipping": true,
+    "stock": 38,
+    "images": [
+      "/img/products/185-1.webp",
+      "/img/products/185-2.webp",
+      "/img/products/185-3.webp"
+    ],
+    "description": "Comfort Trends Siyah Kahverengi Terlik, Ayakkabı kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Numara",
+      "options": [
+        {
+          "value": "37",
+          "inStock": true
+        },
+        {
+          "value": "38",
+          "inStock": true
+        },
+        {
+          "value": "39",
+          "inStock": true
+        },
+        {
+          "value": "40",
+          "inStock": true
+        },
+        {
+          "value": "41",
+          "inStock": true
+        },
+        {
+          "value": "42",
+          "inStock": true
+        },
+        {
+          "value": "43",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-06-30T00:00:00.000Z",
+    "campaignSlugs": [
+      "adim-adim"
+    ]
+  },
+  {
+    "id": "186",
+    "name": "Topuklu Ayakkabı",
+    "brandSlug": "calvin-klein",
+    "brandName": "Calvin Klein",
+    "categorySlug": "ayakkabi",
+    "categoryName": "Ayakkabı",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 2559.99,
+    "oldPrice": null,
+    "rating": 3.9,
+    "reviewCount": 2138,
+    "freeShipping": true,
+    "stock": 24,
+    "images": [
+      "/img/products/186-1.webp",
+      "/img/products/186-2.webp",
+      "/img/products/186-3.webp"
+    ],
+    "description": "Calvin Klein Topuklu Ayakkabı, Ayakkabı kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Numara",
+      "options": [
+        {
+          "value": "37",
+          "inStock": true
+        },
+        {
+          "value": "38",
+          "inStock": false
+        },
+        {
+          "value": "39",
+          "inStock": true
+        },
+        {
+          "value": "40",
+          "inStock": true
+        },
+        {
+          "value": "41",
+          "inStock": true
+        },
+        {
+          "value": "42",
+          "inStock": true
+        },
+        {
+          "value": "43",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-01-09T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "187",
+    "name": "Altın Rengi Kadın Ayakkabı",
+    "brandSlug": "fashion-diva",
+    "brandName": "Fashion Diva",
+    "categorySlug": "ayakkabi",
+    "categoryName": "Ayakkabı",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 1599.99,
+    "oldPrice": 2003.99,
+    "rating": 4.8,
+    "reviewCount": 1279,
+    "freeShipping": true,
+    "stock": 4,
+    "images": [
+      "/img/products/187-1.webp",
+      "/img/products/187-2.webp",
+      "/img/products/187-3.webp"
+    ],
+    "description": "Fashion Diva Altın Rengi Kadın Ayakkabı, Ayakkabı kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Numara",
+      "options": [
+        {
+          "value": "37",
+          "inStock": true
+        },
+        {
+          "value": "38",
+          "inStock": false
+        },
+        {
+          "value": "39",
+          "inStock": true
+        },
+        {
+          "value": "40",
+          "inStock": true
+        },
+        {
+          "value": "41",
+          "inStock": true
+        },
+        {
+          "value": "42",
+          "inStock": true
+        },
+        {
+          "value": "43",
+          "inStock": false
+        }
+      ]
+    },
+    "createdAt": "2026-01-03T00:00:00.000Z",
+    "campaignSlugs": [
+      "adim-adim"
+    ]
+  },
+  {
+    "id": "188",
+    "name": "Günlük Kadın Ayakkabı",
+    "brandSlug": "pampi",
+    "brandName": "Pampi",
+    "categorySlug": "ayakkabi",
+    "categoryName": "Ayakkabı",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 959.99,
+    "oldPrice": null,
+    "rating": 4.2,
+    "reviewCount": 65,
+    "freeShipping": true,
+    "stock": 3,
+    "images": [
+      "/img/products/188-1.webp",
+      "/img/products/188-2.webp",
+      "/img/products/188-3.webp"
+    ],
+    "description": "Pampi Günlük Kadın Ayakkabı, Ayakkabı kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Numara",
+      "options": [
+        {
+          "value": "37",
+          "inStock": true
+        },
+        {
+          "value": "38",
+          "inStock": true
+        },
+        {
+          "value": "39",
+          "inStock": false
+        },
+        {
+          "value": "40",
+          "inStock": true
+        },
+        {
+          "value": "41",
+          "inStock": false
+        },
+        {
+          "value": "42",
+          "inStock": false
+        },
+        {
+          "value": "43",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-08-10T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "189",
+    "name": "Kırmızı Kadın Ayakkabı",
+    "brandSlug": "fashion-express",
+    "brandName": "Fashion Express",
+    "categorySlug": "ayakkabi",
+    "categoryName": "Ayakkabı",
+    "storeSlug": "moda-deposu",
+    "storeName": "Moda Deposu",
+    "price": 1119.99,
+    "oldPrice": 1495.99,
+    "rating": 3.4,
+    "reviewCount": 19,
+    "freeShipping": true,
+    "stock": 29,
+    "images": [
+      "/img/products/189-1.webp",
+      "/img/products/189-2.webp",
+      "/img/products/189-3.webp"
+    ],
+    "description": "Fashion Express Kırmızı Kadın Ayakkabı, Ayakkabı kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": {
+      "name": "Numara",
+      "options": [
+        {
+          "value": "37",
+          "inStock": true
+        },
+        {
+          "value": "38",
+          "inStock": true
+        },
+        {
+          "value": "39",
+          "inStock": true
+        },
+        {
+          "value": "40",
+          "inStock": true
+        },
+        {
+          "value": "41",
+          "inStock": true
+        },
+        {
+          "value": "42",
+          "inStock": true
+        },
+        {
+          "value": "43",
+          "inStock": true
+        }
+      ]
+    },
+    "createdAt": "2026-02-17T00:00:00.000Z",
+    "campaignSlugs": [
+      "adim-adim"
+    ]
+  },
+  {
+    "id": "190",
+    "name": "Ingenieur Otomatik Çelik Saat",
+    "brandSlug": "iwc",
+    "brandName": "IWC",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 159999.99,
+    "oldPrice": 185411.99,
+    "rating": 3.4,
+    "reviewCount": 1565,
+    "freeShipping": true,
+    "stock": 8,
+    "images": [
+      "/img/products/190-1.webp",
+      "/img/products/190-2.webp",
+      "/img/products/190-3.webp"
+    ],
+    "description": "IWC Ingenieur Otomatik Çelik Saat, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-10-12T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "191",
+    "name": "Cellini Moonphase Kadın Saat",
+    "brandSlug": "rolex",
+    "brandName": "Rolex",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 511999.99,
+    "oldPrice": null,
+    "rating": 4.4,
+    "reviewCount": 341,
+    "freeShipping": true,
+    "stock": 36,
+    "images": [
+      "/img/products/191-1.webp",
+      "/img/products/191-2.webp",
+      "/img/products/191-3.webp"
+    ],
+    "description": "Rolex Cellini Moonphase Kadın Saat, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-01-20T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "192",
+    "name": "Datejust Kadın Saat",
+    "brandSlug": "rolex",
+    "brandName": "Rolex",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 351999.99,
+    "oldPrice": null,
+    "rating": 3.6,
+    "reviewCount": 2011,
+    "freeShipping": true,
+    "stock": 5,
+    "images": [
+      "/img/products/192-1.webp",
+      "/img/products/192-2.webp",
+      "/img/products/192-3.webp"
+    ],
+    "description": "Rolex Datejust Kadın Saat, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-06-09T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "193",
+    "name": "Altın Rengi Kadın Saat",
+    "brandSlug": "zamansiz",
+    "brandName": "Zamansız",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 25599.99,
+    "oldPrice": 30697.99,
+    "rating": 4.7,
+    "reviewCount": 141,
+    "freeShipping": true,
+    "stock": 21,
+    "images": [
+      "/img/products/193-1.webp",
+      "/img/products/193-2.webp",
+      "/img/products/193-3.webp"
+    ],
+    "description": "Zamansız Altın Rengi Kadın Saat, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "campaignSlugs": []
+  },
+  {
+    "id": "194",
+    "name": "Kadın Kol Saati",
+    "brandSlug": "zamansiz",
+    "brandName": "Zamansız",
+    "categorySlug": "saat-aksesuar",
+    "categoryName": "Saat & Aksesuar",
+    "storeSlug": "saatci-usta",
+    "storeName": "Saatçi Usta",
+    "price": 4159.99,
+    "oldPrice": null,
+    "rating": 3.5,
+    "reviewCount": 1127,
+    "freeShipping": true,
+    "stock": 37,
+    "images": [
+      "/img/products/194-1.webp",
+      "/img/products/194-2.webp",
+      "/img/products/194-3.webp"
+    ],
+    "description": "Zamansız Kadın Kol Saati, Saat & Aksesuar kategorisinde günlük kullanım için tasarlanmıştır. Orijinal ambalajında gönderilir ve 15 gün içinde ücretsiz iade edilebilir.",
+    "variant": null,
+    "createdAt": "2026-08-25T00:00:00.000Z",
+    "campaignSlugs": []
+  }
+]

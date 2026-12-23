@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "title": "Sezon İndirimi",
+    "subtitle": "Giyimde büyük fırsat",
+    "color": "#f27a1a",
+    "image": "/img/products/162-1.webp",
+    "link": "/kampanyalar/sezon-indirimi"
+  },
+  {
+    "id": "2",
+    "title": "Teknoloji Günleri",
+    "subtitle": "Telefon ve bilgisayarda indirim",
+    "color": "#2d3e8f",
+    "image": "/img/products/121-1.webp",
+    "link": "/kampanyalar/teknoloji-gunleri"
+  },
+  {
+    "id": "3",
+    "title": "Evini Yenile",
+    "subtitle": "Ev ve mutfak ürünleri",
+    "color": "#0f8a6d",
+    "image": "/img/products/11-1.webp",
+    "link": "/kampanyalar/evini-yenile"
+  },
+  {
+    "id": "4",
+    "title": "Güzellik Haftası",
+    "subtitle": "Kozmetikte sepette indirim",
+    "color": "#c2185b",
+    "image": "/img/products/1-1.webp",
+    "link": "/kampanyalar/guzellik-haftasi"
+  }
+]

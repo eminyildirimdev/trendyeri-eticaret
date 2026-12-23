@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "slug": "sezon-indirimi",
+    "title": "Sezon İndirimi",
+    "subtitle": "Giyimde büyük fırsat",
+    "discount": 40,
+    "color": "#f27a1a",
+    "image": "/img/products/162-1.webp"
+  },
+  {
+    "id": "2",
+    "slug": "teknoloji-gunleri",
+    "title": "Teknoloji Günleri",
+    "subtitle": "Telefon ve bilgisayarda indirim",
+    "discount": 20,
+    "color": "#2d3e8f",
+    "image": "/img/products/121-1.webp"
+  },
+  {
+    "id": "3",
+    "slug": "evini-yenile",
+    "title": "Evini Yenile",
+    "subtitle": "Ev ve mutfak ürünleri",
+    "discount": 30,
+    "color": "#0f8a6d",
+    "image": "/img/products/11-1.webp"
+  },
+  {
+    "id": "4",
+    "slug": "guzellik-haftasi",
+    "title": "Güzellik Haftası",
+    "subtitle": "Kozmetikte sepette indirim",
+    "discount": 25,
+    "color": "#c2185b",
+    "image": "/img/products/1-1.webp"
+  },
+  {
+    "id": "5",
+    "slug": "adim-adim",
+    "title": "Adım Adım Fırsat",
+    "subtitle": "Ayakkabı ve çantada",
+    "discount": 35,
+    "color": "#6d4c41",
+    "image": "/img/products/88-1.webp"
+  },
+  {
+    "id": "6",
+    "slug": "spor-zamani",
+    "title": "Spor Zamanı",
+    "subtitle": "Sahaya hazır ol",
+    "discount": 15,
+    "color": "#1565c0",
+    "image": "/img/products/137-1.webp"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "1",
+    "slug": "kadin-giyim",
+    "name": "Kadın Giyim",
+    "image": "/img/products/162-1.webp",
+    "productCount": 10
+  },
+  {
+    "id": "2",
+    "slug": "erkek-giyim",
+    "name": "Erkek Giyim",
+    "image": "/img/products/83-1.webp",
+    "productCount": 5
+  },
+  {
+    "id": "3",
+    "slug": "ayakkabi",
+    "name": "Ayakkabı",
+    "image": "/img/products/88-1.webp",
+    "productCount": 10
+  },
+  {
+    "id": "4",
+    "slug": "canta",
+    "name": "Çanta",
+    "image": "/img/products/172-1.webp",
+    "productCount": 5
+  },
+  {
+    "id": "5",
+    "slug": "saat-aksesuar",
+    "name": "Saat & Aksesuar",
+    "image": "/img/products/93-1.webp",
+    "productCount": 19
+  },
+  {
+    "id": "6",
+    "slug": "kozmetik",
+    "name": "Kozmetik",
+    "image": "/img/products/1-1.webp",
+    "productCount": 13
+  },
+  {
+    "id": "7",
+    "slug": "telefon",
+    "name": "Cep Telefonu",
+    "image": "/img/products/121-1.webp",
+    "productCount": 16
+  },
+  {
+    "id": "8",
+    "slug": "bilgisayar-tablet",
+    "name": "Bilgisayar & Tablet",
+    "image": "/img/products/78-1.webp",
+    "productCount": 8
+  },
+  {
+    "id": "9",
+    "slug": "elektronik",
+    "name": "Elektronik Aksesuar",
+    "image": "/img/products/99-1.webp",
+    "productCount": 14
+  },
+  {
+    "id": "10",
+    "slug": "ev-yasam",
+    "name": "Ev & Yaşam",
+    "image": "/img/products/11-1.webp",
+    "productCount": 10
+  },
+  {
+    "id": "11",
+    "slug": "mutfak",
+    "name": "Mutfak",
+    "image": "/img/products/48-1.webp",
+    "productCount": 30
+  },
+  {
+    "id": "12",
+    "slug": "spor-outdoor",
+    "name": "Spor & Outdoor",
+    "image": "/img/products/137-1.webp",
+    "productCount": 17
+  }
+]

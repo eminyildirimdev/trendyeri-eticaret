@@ -1,0 +1,20 @@
+[
+  {
+    "id": "standard",
+    "name": "Standart Teslimat",
+    "description": "2-4 iş günü içinde kapında",
+    "price": 49.99
+  },
+  {
+    "id": "fast",
+    "name": "Hızlı Teslimat",
+    "description": "Yarın kapında",
+    "price": 79.99
+  },
+  {
+    "id": "point",
+    "name": "Teslimat Noktası",
+    "description": "Seçtiğin noktadan teslim al",
+    "price": 29.99
+  }
+]
