@@ -1,0 +1,31 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isUser(uid) { return signedIn() && request.auth.uid == uid; }
+
+    // Belge kimliği kullanıcı kimliği olan koleksiyonlar
+    match /users/{uid} { allow read, write: if isUser(uid); }
+    match /carts/{uid} { allow read, write: if isUser(uid); }
+    match /favorites/{uid} { allow read, write: if isUser(uid); }
+
+    // userId alanı taşıyan koleksiyonlar
+    match /addresses/{id} {
+      allow read, delete: if signedIn() && resource.data.userId == request.auth.uid;
+      allow create: if isUser(request.resource.data.userId);
+      allow update: if isUser(resource.data.userId) && isUser(request.resource.data.userId);
+    }
+    match /orders/{id} {
+      allow read: if signedIn() && resource.data.userId == request.auth.uid;
+      allow create: if isUser(request.resource.data.userId);
+    }
+
+    // Yorumlar herkese açık okunur; yalnızca sahibi yazar ve siler
+    match /reviews/{id} {
+      allow read: if true;
+      allow create, update: if isUser(request.resource.data.userId)
+        && request.resource.data.rating >= 1 && request.resource.data.rating <= 5;
+      allow delete: if signedIn() && resource.data.userId == request.auth.uid;
+    }
+  }
+}
