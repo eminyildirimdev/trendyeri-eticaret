@@ -6,6 +6,14 @@ const variant = ref<string | null>(null)
 watch(() => props.product.id, () => { variant.value = null })
 const { addToCart } = useCart()
 const { isFavorite, toggleFavorite } = useFavorites()
+const auth = useAuthStore()
+const ui = useUiStore()
+const asking = ref(false)
+
+function openQuestion(): void {
+  if (auth.isLoggedIn) asking.value = true
+  else ui.open('login')
+}
 </script>
 
 <template>
@@ -17,7 +25,7 @@ const { isFavorite, toggleFavorite } = useFavorites()
       <BaseTag v-if="product.freeShipping" tone="green"><BaseIcon name="truck" :size="13" /> Kargo Bedava</BaseTag>
       <BaseTag v-if="product.stock < 10">Son {{ product.stock }} ürün</BaseTag>
     </div>
-    <p>Satıcı: <NuxtLink :to="`/magaza/${product.storeSlug}`" class="link">{{ product.storeName }}</NuxtLink></p>
+    <p>Satıcı: <NuxtLink :to="`/magaza/${product.storeSlug}`" class="link">{{ product.storeName }}</NuxtLink> · <button type="button" class="link" @click="openQuestion">Satıcıya Sor</button></p>
     <VariantSelector v-if="product.variant" v-model="variant" :variant="product.variant" />
     <div class="actions">
       <BaseButton block @click="addToCart(product, variant)">Sepete Ekle</BaseButton>
@@ -25,6 +33,7 @@ const { isFavorite, toggleFavorite } = useFavorites()
         <BaseIcon name="heart" :filled="isFavorite(product.id)" />
       </BaseButton>
     </div>
+    <QuestionModal v-if="asking" :product="product" @close="asking = false" />
   </div>
 </template>
 
