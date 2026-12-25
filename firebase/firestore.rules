@@ -20,6 +20,16 @@ service cloud.firestore {
       allow create: if isUser(request.resource.data.userId);
     }
 
+    match /collections/{id} {
+      allow read, delete: if signedIn() && resource.data.userId == request.auth.uid;
+      allow create: if isUser(request.resource.data.userId);
+      allow update: if isUser(resource.data.userId) && isUser(request.resource.data.userId);
+    }
+    match /questions/{id} {
+      allow read, delete: if signedIn() && resource.data.userId == request.auth.uid;
+      allow create: if isUser(request.resource.data.userId) && request.resource.data.text.size() >= 10;
+    }
+
     // Yorumlar herkese açık okunur; yalnızca sahibi yazar ve siler
     match /reviews/{id} {
       allow read: if true;
