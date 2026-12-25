@@ -4,6 +4,7 @@ await useAsyncData('catalog', () => catalog.load())
 </script>
 
 <template>
+  <NuxtLoadingIndicator color="#f27a1a" />
   <NuxtLayout>
     <NuxtPage />
   </NuxtLayout>
