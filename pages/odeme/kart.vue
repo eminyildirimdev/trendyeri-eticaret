@@ -6,7 +6,7 @@ const auth = useAuthStore()
 const cart = useCartStore()
 const toast = useToast()
 const orders = useOrders()
-const { addresses, load } = useAddresses()
+const { addresses, loading, failure, load } = useAddresses()
 const { state, reset, shippingCost, discount, total } = useCheckout()
 const busy = ref(false)
 
@@ -61,6 +61,8 @@ async function pay(): Promise<void> {
   <div class="split">
     <form class="card stack" novalidate @submit.prevent="pay">
       <h1>Kart Bilgileri</h1>
+      <BaseSpinner v-if="loading" />
+      <ErrorState v-else-if="failure" :message="failure" @retry="load()" />
       <p class="muted">Gerçek ödeme alınmaz. Deneme için 4111 1111 1111 1111 kullanabilirsiniz.</p>
       <FormField v-model="values.holder" label="Kart Üzerindeki İsim" autocomplete="cc-name" :error="errors.holder" />
       <FormField v-model="values.number" label="Kart Numarası" autocomplete="cc-number" :error="errors.number" />
@@ -70,6 +72,6 @@ async function pay(): Promise<void> {
       </div>
       <NuxtLink to="/odeme/kargo" class="link">← Kargoya dön</NuxtLink>
     </form>
-    <CheckoutSummary :action-label="busy ? 'İşleniyor…' : 'Siparişi Tamamla'" :disabled="busy" @action="pay" />
+    <CheckoutSummary :action-label="busy ? 'İşleniyor…' : 'Siparişi Tamamla'" :disabled="busy || loading || Boolean(failure)" @action="pay" />
   </div>
 </template>
