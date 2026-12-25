@@ -23,6 +23,7 @@ resource('/campaigns', db.campaigns, 'Kampanya')
 
 catalogRouter.get('/banners', (_req, res) => ok(res, db.banners))
 catalogRouter.get('/shipping-options', (_req, res) => ok(res, db.shipping))
+catalogRouter.get('/coupons', (_req, res) => ok(res, db.coupons))
 
 catalogRouter.get('/search/suggestions', (req, res) => {
   const q = typeof req.query.q === 'string' ? req.query.q.trim() : ''

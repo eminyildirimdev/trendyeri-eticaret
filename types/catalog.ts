@@ -77,3 +77,11 @@ export interface ShippingOption {
   description: string
   price: number
 }
+
+export interface Coupon {
+  id: string
+  code: string
+  title: string
+  amount: number
+  minSubtotal: number
+}

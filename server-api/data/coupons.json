@@ -1,0 +1,5 @@
+[
+  { "id": "k1", "code": "HOSGELDIN50", "title": "Hoş geldin kuponu", "amount": 50, "minSubtotal": 300 },
+  { "id": "k2", "code": "SEPET150", "title": "Sepette 150 TL", "amount": 150, "minSubtotal": 1500 },
+  { "id": "k3", "code": "BUYUK400", "title": "Büyük alışveriş kuponu", "amount": 400, "minSubtotal": 5000 }
+]

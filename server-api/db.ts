@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs'
-import type { Banner, Brand, Campaign, Category, Product, ShippingOption, Store } from '../types'
+import type { Banner, Brand, Campaign, Category, Coupon, Product, ShippingOption, Store } from '../types'
 
 const load = <T>(name: string): T => JSON.parse(readFileSync(new URL(`./data/${name}.json`, import.meta.url), 'utf8')) as T
 
@@ -11,4 +11,5 @@ export const db = {
   campaigns: load<Campaign[]>('campaigns'),
   banners: load<Banner[]>('banners'),
   shipping: load<ShippingOption[]>('shipping'),
+  coupons: load<Coupon[]>('coupons'),
 }
