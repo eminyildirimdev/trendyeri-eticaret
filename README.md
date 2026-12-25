@@ -79,27 +79,30 @@ scripts/        veri üretimi, seed, denetim
 | `/odeme/adres`, `/odeme/kargo`, `/odeme/kart` | odeme/* | CSR | Giriş ve sepet gerekir |
 | `/siparis-onay/:id` | siparis-onay/[id] | CSR | Kullanıcıya özel |
 | `/giris`, `/uyelik`, `/sifremi-unuttum` | giris, uyelik, sifremi-unuttum | CSR | Oturum durumu tarayıcıda; SEO önceliği yok |
+| `/canli-destek` | canli-destek | CSR | Yalnızca tarayıcıda çalışan sohbet |
 | `/hesabim` (üst rota) | hesabim | CSR | İç içe rota |
-| `/hesabim`, `…/siparislerim`, `…/siparislerim/:id`, `…/adreslerim`, `…/favorilerim`, `…/degerlendirmelerim` | hesabim/* | CSR | Kullanıcıya özel |
+| `/hesabim`, `…/siparislerim`, `…/siparislerim/:id`, `…/adreslerim`, `…/favorilerim`, `…/degerlendirmelerim`, `…/koleksiyonlarim`, `…/kuponlarim`, `…/sorularim` | hesabim/* | CSR | Kullanıcıya özel |
 | diğer adresler | [...slug] → error.vue | SSR | 404 ve genel hata |
 
-Pencereler: mini sepet, mobil menü, mobil filtre paneli, adres ekle/düzenle, giriş, hızlı bakış, bildirim (toast).
+Pencereler: mini sepet, mobil menü, mobil filtre paneli, adres ekle/düzenle, giriş, hızlı bakış, satıcıya sor, bildirim (toast).
 
 ## Express uçları
 
-`/api` altında: `health`, `products` (filtre: `q, category, brand, store, campaign, ids, size, minPrice, maxPrice, rating, freeShipping`; `sort`; `page, limit`), `products/:id`, `products/:id/similar`, `recommendations`, `categories`, `categories/:slug`, `brands`, `brands/:slug`, `stores`, `stores/:slug`, `campaigns`, `campaigns/:slug`, `banners`, `shipping-options`, `search/suggestions` (`q`).
+`/api` altında: `health`, `products` (filtre: `q, category, brand, store, campaign, ids, size, minPrice, maxPrice, rating, freeShipping`; `sort`; `page, limit`), `products/:id`, `products/:id/similar`, `recommendations`, `categories`, `categories/:slug`, `brands`, `brands/:slug`, `stores`, `stores/:slug`, `campaigns`, `campaigns/:slug`, `banners`, `shipping-options`, `coupons`, `search/suggestions` (`q`).
 
 Yanıt biçimi: `{ success: true, data }` veya `{ success: false, error: { code, message } }`.
 
 ## Firestore koleksiyonları
 
-`users`, `carts`, `favorites`, `addresses`, `orders`, `reviews`. Kullanıcı yalnızca kendi verisine erişir; yorumlar herkese açık okunur.
+`users`, `carts`, `favorites`, `addresses`, `orders`, `reviews`, `collections`, `questions`. Kullanıcı yalnızca kendi verisine erişir; yorumlar herkese açık okunur.
 
 ## Bilinen eksikler
 
 - Gerçek bir Firebase projesine bağlanıp denenmedi; testler yerel emülatörle yapıldı.
 - Google ile giriş yok (isteğe bağlıydı).
-- Trendyol'daki bazı alanlar yapılmadı: kuponlarım, satıcıya soru, canlı destek, koleksiyonlar, satıcı paneli.
+- Satıcı paneli yapılmadı; satıcı soruları bu yüzden yanıtsız kalır.
+- Canlı destek gerçek bir temsilciye bağlanmaz, hazır yanıt veren bir benzetimdir.
+- Kuponlar herkese aynıdır ve kullanınca tükenmez.
 - Sipariş durumu sunucu olmadığı için değişmez; yeni siparişler "Hazırlanıyor" kalır.
 - Toplam ve indirim istemcide hesaplanır (ödeme simülasyonu).
 - Ürünlerde renk varyantı yok; yalnızca beden, numara, kapasite.
