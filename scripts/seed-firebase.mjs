@@ -62,6 +62,18 @@ await setDoc(doc(db, 'reviews', `${products[0].id}_${uid}`), {
   userName: 'Test Kullanıcı', rating: 5, comment: 'Kargo hızlıydı, ürün beklediğim gibi.', createdAt: Date.now() - 3 * 86400000,
 })
 
+await setDoc(doc(db, 'collections', `sample-${uid}`), {
+  userId: uid, name: 'Beğendiklerim', productIds: [products[1].id], createdAt: Date.now() - 2 * 86400000,
+})
+// Sorular güncellenemez, yoksa oluşturulur
+const questionRef = doc(db, 'questions', `sample-${uid}`)
+if (!(await getDoc(questionRef).then((s) => s.exists(), () => false))) {
+  await setDoc(questionRef, {
+    userId: uid, productId: products[0].id, productName: `${products[0].brandName} ${products[0].name}`,
+    storeName: products[0].storeName, text: 'Ürün ne zaman kargoya verilir?', createdAt: Date.now() - 86400000,
+  })
+}
+
 console.log(`Hazır. Test kullanıcısı: ${EMAIL} / ${PASSWORD}`)
 await terminate(db)
 process.exit(0)
