@@ -1,6 +1,6 @@
 const staticPages = ['/hakkimizda', '/sss', '/iletisim', '/gizlilik', '/iade-kosullari', '/kullanim-kosullari']
 const serverPages = ['/', '/ara', '/kategori/**', '/urun/**', '/marka/**', '/magaza/**', '/kampanyalar', '/kampanyalar/**']
-const clientPages = ['/sepet', '/odeme/**', '/siparis-onay/**', '/hesabim', '/hesabim/**', '/giris', '/uyelik', '/sifremi-unuttum']
+const clientPages = ['/sepet', '/odeme/**', '/siparis-onay/**', '/hesabim', '/hesabim/**', '/giris', '/uyelik', '/sifremi-unuttum', '/canli-destek']
 
 const rules = <T>(paths: string[], rule: T) => Object.fromEntries(paths.map((path) => [path, rule]))
 

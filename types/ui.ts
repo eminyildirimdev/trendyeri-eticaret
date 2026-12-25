@@ -17,3 +17,9 @@ export interface SelectOption {
 }
 
 export type Rule = (value: string) => true | string
+
+export interface ChatMessage {
+  id: number
+  from: 'user' | 'bot'
+  text: string
+}
