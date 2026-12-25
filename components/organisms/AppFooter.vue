@@ -2,6 +2,7 @@
 const catalog = useCatalogStore()
 const info = [
   { to: '/hakkimizda', label: 'Hakkımızda' }, { to: '/iletisim', label: 'İletişim' }, { to: '/sss', label: 'Sıkça Sorulan Sorular' },
+  { to: '/canli-destek', label: 'Canlı Destek' },
 ]
 const legal = [
   { to: '/iade-kosullari', label: 'İade ve Değişim' }, { to: '/kullanim-kosullari', label: 'Kullanım Koşulları' }, { to: '/gizlilik', label: 'Gizlilik Politikası' },

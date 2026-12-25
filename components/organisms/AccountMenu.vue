@@ -5,6 +5,9 @@ const links = [
   { to: '/hesabim/siparislerim', label: 'Siparişlerim' },
   { to: '/hesabim/adreslerim', label: 'Adreslerim' },
   { to: '/hesabim/favorilerim', label: 'Favorilerim' },
+  { to: '/hesabim/koleksiyonlarim', label: 'Koleksiyonlarım' },
+  { to: '/hesabim/kuponlarim', label: 'Kuponlarım' },
+  { to: '/hesabim/sorularim', label: 'Satıcı Sorularım' },
   { to: '/hesabim/degerlendirmelerim', label: 'Değerlendirmelerim' },
 ]
 </script>
